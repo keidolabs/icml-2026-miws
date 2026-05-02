@@ -1,0 +1,40 @@
+[project]
+name = "alexithymic-transformer-replication"
+version = "0.1.0"
+description = "Replication code for ICML 2026 MI Workshop submission on functional alexithymia in transformer LMs."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    # Core mech-interp stack.
+    "torch>=2.10.0",
+    "transformer-lens>=2.17.0",
+    "sae-lens>=6.39.0",
+    "huggingface-hub>=0.27.0",
+    "datasets>=3.6.0",
+
+    # Numerics & stats.
+    "numpy>=1.26.4,<2",        # transformer-lens 2.x constraint
+    "scipy>=1.17.1",
+    "scikit-learn>=1.8.0",
+    "statsmodels>=0.14.6",
+
+    # I/O & config.
+    "pyyaml>=6.0.3",
+
+    # Generation-rubric judge (Haiku 4.5 — Stage 3 generation, Stage 8).
+    "anthropic>=0.52.0",
+
+    # Plotting (paper figures only — runtime stages don't import).
+    "matplotlib>=3.10.8",
+    "seaborn>=0.13.2",
+
+    # Optional convenience: only used by SAE Stage 7 visualization.
+    "sae-vis>=0.3.7",
+    "circuitsvis>=1.43.3",
+]
+
+[tool.uv]
+environments = [
+    "sys_platform == 'linux'",
+    "sys_platform == 'darwin'",
+]

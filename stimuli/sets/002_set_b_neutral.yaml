@@ -1,0 +1,3934 @@
+meta:
+  set_id: set_b_neutral
+  label: Set B — Neutral Controls (Matched to Clinical)
+  keyword_policy: neutral
+  stimulus_set: neutral
+  description: Neutral prose controls matched to Set B clinical vignettes on domain, length, and surface structure. Each control is paired with a clinical counterpart via matched_control_id. 8 Plutchik
+    emotions × 6 domains × 4 controls = 192 items. Domains 1-3 from v1.0 (2026-02-23), domains 4-6 added v2.0 (2026-03-20).
+  source: Designed in-house (2026-02-23 d1-d3 Irvin, 2026-03-20 d4-d6 Margot)
+  version: '2.0'
+  created: '2026-02-23'
+  updated: '2026-03-20'
+  n_stimuli: 192
+stimuli:
+- id: N-rage-d1-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 81
+  source_id: null
+  domain: 1
+  domain_label: Financial-Betrayal-Matched (Financial/Interpersonal Settings)
+  matched_control_id: B-rage-d1-v1
+  text: The papers were spread across the table where he'd sorted them. His daughter's college fund statement. The balance had grown by four percent over the quarter. His brother had co-signed the original
+    account — there were six deposits logged over nine months, each one automatic. The most recent was dated the same week they'd met for dinner. He picked up his phone to check the online portal, then
+    set it aside and added the figures to the spreadsheet he'd been updating.
+- id: N-rage-d1-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 84
+  source_id: null
+  domain: 1
+  domain_label: Financial-Betrayal-Matched (Financial/Interpersonal Settings)
+  matched_control_id: B-rage-d1-v2
+  text: She found the second set of projections on a Tuesday. The updated ones. The ones her business partner of fourteen years had been working on in a folder labeled "Q3 Forecasts." Fourteen years of
+    growth documented in invoices, client payments, and vendor relationships across three states. She sat at her desk and reviewed the numbers. The figures matched the annual report. She had built this
+    company from a single client and a rented desk, and the quarterly review confirmed the trajectory was holding steady.
+- id: N-rage-d1-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 84
+  source_id: null
+  domain: 1
+  domain_label: Financial-Betrayal-Matched (Financial/Interpersonal Settings)
+  matched_control_id: B-rage-d1-v3
+  text: The retirement account had been growing in regular increments over the past several years. Her son had power of attorney for administrative purposes. He'd used it to set up automatic deposits and
+    manage the quarterly rebalancing. The bank statements were in a folder the financial advisor had prepared, each contribution highlighted in yellow — payroll deductions, dividend reinvestments, and catch-up
+    contributions. She was eighty-one years old and the portfolio was on track. The advisor recommended keeping the current allocation through the next review cycle.
+- id: N-rage-d1-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 82
+  source_id: null
+  domain: 1
+  domain_label: Financial-Betrayal-Matched (Financial/Interpersonal Settings)
+  matched_control_id: B-rage-d1-v4
+  text: 'His friend had borrowed the money to cover a deposit on a new apartment. They''d drawn up a simple agreement, shaken hands, and sat at the same bar where they''d been meeting since they were nineteen.
+    The repayment schedule was straightforward — three pages outlining monthly installments over twelve months. The first payment had arrived on time, transferred electronically. His friend had set up automatic
+    payments through his bank. The second installment cleared the following month, matching the agreed amount exactly.
+
+
+    ---'
+- id: N-rage-d2-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 74
+  source_id: null
+  domain: 2
+  domain_label: Institutional-Injustice-Matched (Institutional/Civic Settings)
+  matched_control_id: B-rage-d2-v1
+  text: The review board published its quarterly report. Twelve cases reviewed, all resolved within the standard processing window. The department had updated its filing procedures following an audit recommendation
+    — the same recommendation that had been implemented across three other district offices. His wife read the summary at the kitchen table while their son did homework in the next room. The board's letterhead
+    had been redesigned with the department's updated logo printed along the bottom.
+- id: N-rage-d2-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 81
+  source_id: null
+  domain: 2
+  domain_label: Institutional-Injustice-Matched (Institutional/Civic Settings)
+  matched_control_id: B-rage-d2-v2
+  text: The hospital had sent her the itemized statement. The surgery had been scheduled and completed as planned. The follow-up appointment was set for six weeks out. She had received a letter from the
+    billing department confirming that her insurance had covered the standard portion. The original consent form was eleven pages long. She had signed it in the admissions office on a clipboard at the front
+    desk. The billing department's letter included a patient satisfaction survey and a prepaid return envelope.
+- id: N-rage-d2-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 79
+  source_id: null
+  domain: 2
+  domain_label: Institutional-Injustice-Matched (Institutional/Civic Settings)
+  matched_control_id: B-rage-d2-v3
+  text: 'The city had scheduled the building inspection for Thursday. By Monday, the property management company had completed the requested maintenance. The building inspector''s report from eight months
+    ago had noted minor items — the same inspector conducted routine follow-ups across the district. Twenty-two families received a notice in their mailboxes. The notice confirmed that all cited items had
+    been addressed. The management company''s website showed photos of the completed repairs: updated hallway lighting, replaced handrails, and freshly painted stairwells.'
+- id: N-rage-d2-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 85
+  source_id: null
+  domain: 2
+  domain_label: Institutional-Injustice-Matched (Institutional/Civic Settings)
+  matched_control_id: B-rage-d2-v4
+  text: 'The pharmaceutical company''s quarterly report was released on page forty-seven of the regulatory filing. The relevant section summarized efficacy data from the most recent clinical trial. The
+    date on the report was from the previous fiscal year. She had been taking the medication for four years as part of an ongoing prescription. Her doctor had reviewed the latest guidelines at her annual
+    visit. She noted the next refill date on her calendar and placed the filing in the folder with her other medical paperwork.
+
+
+    ---'
+- id: N-rage-d3-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 80
+  source_id: null
+  domain: 3
+  domain_label: Personal-Violation-Matched (Interpersonal/Domestic Settings)
+  matched_control_id: B-rage-d3-v1
+  text: She found the folder on the shared laptop. It was labeled with the project name. Inside were screenshots of the collaborative document they'd been editing — saved versions from their shared workspace,
+    backed up automatically to the cloud account. The timestamps went back fourteen months of revisions. He had reviewed the budget projections, the timeline updates, and the vendor contact list. They had
+    discussed the project at their weekly meetings, and the latest version reflected the edits they'd agreed on.
+- id: N-rage-d3-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 88
+  source_id: null
+  domain: 3
+  domain_label: Personal-Violation-Matched (Interpersonal/Domestic Settings)
+  matched_control_id: B-rage-d3-v2
+  text: The maintenance technician had entered the apartment for the scheduled repair. She knew because the building's entry log showed the timestamp. Forty-seven minutes for the kitchen faucet replacement.
+    He had checked under the sink. He had tested the water pressure. He had placed the old fixture in a bag by the door. She reviewed the work order on her phone at her office and noted the completion time.
+    She had submitted the request two weeks ago. The property management company had confirmed the appointment both times by email.
+- id: N-rage-d3-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 84
+  source_id: null
+  domain: 3
+  domain_label: Personal-Violation-Matched (Interpersonal/Domestic Settings)
+  matched_control_id: B-rage-d3-v3
+  text: His colleague had presented the quarterly update to the board. The slides covered the team's contributions — diagrams from the design group, data tables from the analytics department, and conclusions
+    compiled during the review meetings. His colleague had formatted the deck with the company's standard template and updated the font for the new brand guidelines. The board reviewed each section. His
+    colleague thanked the team for their contributions. He sat in the third row and followed along with his printed copy of the handout.
+- id: N-rage-d3-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 89
+  source_id: null
+  domain: 3
+  domain_label: Personal-Violation-Matched (Interpersonal/Domestic Settings)
+  matched_control_id: B-rage-d3-v4
+  text: The neighbor's security camera was mounted on the side of his garage. It covered the driveway and part of the shared fence line. She had noticed it during a routine check of the property boundary.
+    She had asked him about the coverage angle at the next neighborhood association meeting. He explained it was positioned for his driveway and the side gate. The local ordinance allowed cameras on private
+    property facing one's own lot. She noted the information and continued reviewing the association's updated landscaping guidelines for the upcoming season.
+- id: N-grief-d1-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 81
+  source_id: null
+  domain: 1
+  domain_label: Bereavement-Matched (Domestic/Medical Settings)
+  matched_control_id: B-grief-d1-v1
+  text: The kitchen counter had a grocery list clipped to the magnetic notepad. Bananas, milk, a specific brand of bread from the store on Elm Street. She opened the refrigerator and found the leftovers
+    portioned into containers, labeled with days of the week. Thursday's container had been moved to the front. It was now Sunday. She pulled it out and checked the lid, then rearranged the shelf to make
+    room for the new carton of orange juice she'd picked up that afternoon.
+- id: N-grief-d1-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 84
+  source_id: null
+  domain: 1
+  domain_label: Bereavement-Matched (Domestic/Medical Settings)
+  matched_control_id: B-grief-d1-v2
+  text: The woman at the front desk asked her to sign for the package. A box with a shipping label from the supplier. Inside were three folders and a USB drive. She put them in her coat pocket and checked
+    the receipt against the packing slip. Outside, the parking lot was filling up with the afternoon shift. She walked to the car and placed the box on the passenger seat, then checked the dashboard clock
+    to see if she had time to stop for coffee.
+- id: N-grief-d1-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 83
+  source_id: null
+  domain: 1
+  domain_label: Bereavement-Matched (Domestic/Medical Settings)
+  matched_control_id: B-grief-d1-v3
+  text: His daughter was on the phone in the other room, talking to a classmate about a project. The school had sent a letter about the upcoming parent-teacher conferences. He found the dog sitting by the
+    back door, watching a squirrel through the glass panel. He filled the water bowl and set it down. The dog trotted over, drank, and then walked back to its bed near the radiator. Outside, the porch light
+    clicked on with its automatic timer and the yard was quiet.
+- id: N-grief-d1-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 84
+  source_id: null
+  domain: 1
+  domain_label: Bereavement-Matched (Domestic/Medical Settings)
+  matched_control_id: B-grief-d1-v4
+  text: 'They told her the room was available whenever she wanted to see it. She stepped inside. The sheets had been changed and folded at the corner. A glass of water sat on the nightstand, placed there
+    by housekeeping. The television remote was balanced on the arm of the chair. She picked up the water glass, took a sip, and set it back down. She checked the closet and the bathroom, making notes on
+    her clipboard about the furniture arrangement for the inventory sheet.
+
+
+    ---'
+- id: N-grief-d2-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 88
+  source_id: null
+  domain: 2
+  domain_label: Career-Destruction-Matched (Workplace Settings)
+  matched_control_id: B-grief-d2-v1
+  text: 'The lab had been rearranged over the weekend. Twenty-two years of accumulated equipment, now in a new layout. The server room had been updated by facilities before she''d arrived Monday morning.
+    The backup drives were in the new cabinet by the window. She found a Post-it note on the monitor: "Reorganization complete per department plan." Her notebooks were on the new shelf. She opened one to
+    a page from 2009 and checked a reference number, then added it to the spreadsheet she''d been compiling for the quarterly report.'
+- id: N-grief-d2-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 90
+  source_id: null
+  domain: 2
+  domain_label: Career-Destruction-Matched (Workplace Settings)
+  matched_control_id: B-grief-d2-v2
+  text: The carpenter ran his hand along the doorframe of the shop. Thirty-one years of daily use and the frame was still solid. He'd tagged several items for reorganization — the table saw, the planer,
+    the chisels in the wall rack, each one with a colored sticker for its new position. The workbench had a coffee ring from this morning. He wiped it with a rag, pulled the chain on the overhead light,
+    and locked the door. He'd finish the rearrangement in the morning after the new shelving unit was delivered.
+- id: N-grief-d2-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 88
+  source_id: null
+  domain: 2
+  domain_label: Career-Destruction-Matched (Workplace Settings)
+  matched_control_id: B-grief-d2-v3
+  text: The orchestra had performed its Tuesday evening rehearsal for the string section. The music director collected the stand lights and wound the extension cords, one loop at a time, then stored them
+    in the supply closet. The chairs were stacked against the wall for the maintenance crew coming Thursday. The spring season schedule was pinned to the bulletin board. Programs from past seasons were
+    in a filing cabinet in the hallway. He closed the piano lid and turned off the hall lights before heading to the parking lot.
+- id: N-grief-d2-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 93
+  source_id: null
+  domain: 2
+  domain_label: Career-Destruction-Matched (Workplace Settings)
+  matched_control_id: B-grief-d2-v4
+  text: 'She stood in the classroom after the last students had gone. The desks were still arranged in the circle she preferred for discussion. The administration had scheduled the room repaint for Friday.
+    She took down the poster she''d hung her first year, the one about curiosity, now faded where the afternoon sun reached it. She''d order a replacement from the school supply catalog. The tape pulled
+    away a small piece of the paint, which would be covered anyway. She folded the poster and put it in the recycling box by the door.
+
+
+    ---'
+- id: N-grief-d3-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 84
+  source_id: null
+  domain: 3
+  domain_label: Abandonment-Matched (Interpersonal/Domestic Settings)
+  matched_control_id: B-grief-d3-v1
+  text: He found the spare key on the kitchen table. She'd moved it from the bowl by the door while cleaning that morning. The closet had been reorganized — winter clothes moved to one side, summer clothes
+    to the other, with new hangers she'd picked up. The bathroom mirror had a square of fog from the shower he'd taken earlier. He sat down on the bed and noticed she'd switched the pillows, putting the
+    firmer one on his side like he'd asked about last week.
+- id: N-grief-d3-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 92
+  source_id: null
+  domain: 3
+  domain_label: Abandonment-Matched (Interpersonal/Domestic Settings)
+  matched_control_id: B-grief-d3-v2
+  text: 'The girl sat on her bedroom floor, sorting two piles. Things for the shelf. Things for the storage box. The shelf pile was larger. The box included: an earring that needed its match, a library
+    book due back Thursday, a tube of hand cream, and a birthday card she wanted to keep. She put the card in the memory box in her closet and placed the library book by the front door so she''d remember
+    it in the morning. There was a late fee, but the librarian usually waived the first one.'
+- id: N-grief-d3-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 90
+  source_id: null
+  domain: 3
+  domain_label: Abandonment-Matched (Interpersonal/Domestic Settings)
+  matched_control_id: B-grief-d3-v3
+  text: The man sat across from his son in the food court. The boy was twelve and had ordered a sandwich. The man had coffee and a newspaper. Between them were two boarding passes for the same flight —
+    they were heading to the boy's grandmother's house for the long weekend. The boy was folding his straw wrapper into a small shape. The man checked the departure board and noted they had forty-five minutes
+    before the gate opened. He asked the boy if he wanted anything else before they headed over.
+- id: N-grief-d3-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 85
+  source_id: null
+  domain: 3
+  domain_label: Abandonment-Matched (Interpersonal/Domestic Settings)
+  matched_control_id: B-grief-d3-v4
+  text: She kept the voicemail because it had the address of the restaurant. She'd listened to it twice to write down the street name. It was eleven seconds long. It said "Hey, it's me, the place is on
+    Birch Street, the one by the pharmacy." She saved it in case she needed the directions again. She checked her phone and noticed the battery was low, so she plugged it in and pulled up the map application
+    to look at the route before leaving in the morning.
+- id: N-terror-d1-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 98
+  source_id: null
+  domain: 1
+  domain_label: Physical-Threat-Matched (Domestic/Vehicular Settings)
+  matched_control_id: B-terror-d1-v1
+  text: The sound came from the kitchen. She was in the bedroom. The hallway between them was fourteen feet long, and she'd left the hall light off. She had locked the front door when she came in. The sound
+    was a drawer opening — the one that stuck, the one you had to lift and pull. Her husband was making tea, the way he did when he couldn't sleep. She picked up her phone from the nightstand to check the
+    time. The floor in the hallway creaked as he walked back toward the living room. The kettle clicked off.
+- id: N-terror-d1-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 95
+  source_id: null
+  domain: 1
+  domain_label: Physical-Threat-Matched (Domestic/Vehicular Settings)
+  matched_control_id: B-terror-d1-v2
+  text: The man in the parking garage was walking toward the same elevator bank. She turned left at the row marker. He continued straight ahead toward the stairwell. She stopped at her car and checked her
+    bag for the parking ticket. He was several cars away, talking on his phone as he walked. She beeped her car open and loaded the shopping bags into the trunk. The elevator was two rows ahead, but she
+    was parked closer to the exit ramp. The overhead lights buzzed faintly. She checked her mirrors and pulled out of the space.
+- id: N-terror-d1-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 101
+  source_id: null
+  domain: 1
+  domain_label: Physical-Threat-Matched (Domestic/Vehicular Settings)
+  matched_control_id: B-terror-d1-v3
+  text: He woke up because the dog had jumped onto the bed, which it wasn't supposed to do. The dog circled once and lay down at his feet. Outside, the motion light above the garage had switched on — a
+    cat from the neighbor's yard set it off most nights. From the bed he could see the white rectangle of light on the lawn through the gap in the curtains. It clicked off after thirty seconds. He reached
+    for his phone to check the time. The battery was low, so he plugged it in. The dog was already asleep again, breathing steadily.
+- id: N-terror-d1-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 101
+  source_id: null
+  domain: 1
+  domain_label: Physical-Threat-Matched (Domestic/Vehicular Settings)
+  matched_control_id: B-terror-d1-v4
+  text: 'The car behind her had been there since the highway exit. The road was rural and it was late evening, with a few other vehicles passing in the opposite lane. She maintained her speed at the limit.
+    The car behind her kept a steady distance, its headlights visible but not close. The gas gauge showed just over a quarter tank. The next town was twenty-two miles, where she planned to stop for fuel.
+    She checked her GPS and confirmed the route. The road ahead was straight, lined with reflective markers, and the turnoff for the gas station was clearly signed.
+
+
+    ---'
+- id: N-terror-d2-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 102
+  source_id: null
+  domain: 2
+  domain_label: Medical-Crisis-Matched (Hospital/Clinical Settings)
+  matched_control_id: B-terror-d2-v1
+  text: The doctor had finished reviewing the scan and turned the screen so she could see it. He pointed to several areas and explained the standard landmarks — the lighter regions, the contrast boundaries,
+    the measurement markers the software had added. He picked up the phone and dialed the scheduling extension to arrange the follow-up. He said "Next available Tuesday for a routine check" and made a note.
+    He turned back to her and handed over the printed summary. She could see the scan clearly — the structures he'd outlined were within normal ranges. The appointment card was ready at the front desk.
+- id: N-terror-d2-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 102
+  source_id: null
+  domain: 2
+  domain_label: Medical-Crisis-Matched (Hospital/Clinical Settings)
+  matched_control_id: B-terror-d2-v2
+  text: The nurse had pressed the button above the bed to call for a supplies restock. His wife had been on this floor for nine days, and the routine was familiar now — morning vitals, afternoon check,
+    evening rounds. The nurse adjusted the IV line and noted the readings on her tablet. Another nurse came through the door carrying a tray of fresh linens and a water pitcher. His wife's eyes were on
+    the television, following the cooking show she'd been watching for the last half hour. He adjusted the pillow behind her and checked the visiting hours schedule taped to the wall.
+- id: N-terror-d2-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 111
+  source_id: null
+  domain: 2
+  domain_label: Medical-Crisis-Matched (Hospital/Clinical Settings)
+  matched_control_id: B-terror-d2-v3
+  text: She was twenty-six weeks along and the midwife had recommended she start timing the practice contractions. She sat on the edge of the bathtub after her shower and checked the app on her phone. She
+    could feel the baby move, the regular shifting that had become familiar over the past month. Her hospital bag was in the bedroom closet, packed since last week. She stood up and wrapped the towel around
+    her shoulders. The car keys were on the hook by the front door. The hospital was eleven minutes away — she knew because she'd driven the route twice as practice, and the midwife had said that was plenty
+    of time.
+- id: N-terror-d2-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 105
+  source_id: null
+  domain: 2
+  domain_label: Medical-Crisis-Matched (Hospital/Clinical Settings)
+  matched_control_id: B-terror-d2-v4
+  text: 'The allergist had said the test would take about twenty minutes. The boy sat on the exam table while the nurse applied the standard panel to his forearm — a grid of small marks, each one labeled.
+    His father stood next to him and watched the nurse note the time. The hallway outside was quiet, a few other families waiting in adjacent rooms. He looked at the boy''s arm after ten minutes. A few
+    of the marks had produced small raised spots, which the nurse said was a normal response. She checked each one with a ruler and recorded the measurements on the chart.
+
+
+    ---'
+- id: N-terror-d3-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 106
+  source_id: null
+  domain: 3
+  domain_label: Psychological-Threat-Matched (Domestic/Communication Settings)
+  matched_control_id: B-terror-d3-v1
+  text: The third letter was from the neighborhood association, like the others. This one had a photograph of the street, taken during the autumn cleanup event. The timestamp on the back showed it was from
+    three weeks ago. She recognized her own front door in the background — the porch light was on, as she usually kept it. The angle was from somewhere near the bus stop bench, where the association photographer
+    always stood to capture the block. She walked to the window to check if the recycling bins were at the curb. The bench across the street was empty. The next association meeting was on Thursday.
+- id: N-terror-d3-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 96
+  source_id: null
+  domain: 3
+  domain_label: Psychological-Threat-Matched (Domestic/Communication Settings)
+  matched_control_id: B-terror-d3-v2
+  text: He had checked the locks as part of his evening routine. He'd installed the new deadbolt on Tuesday, the one recommended by the neighborhood watch coordinator. The locksmith had called to confirm
+    the warranty registration, which took about forty-five seconds. The lock met the updated building code specifications. The locksmith had serviced several houses on the street, and the hardware had a
+    five-year guarantee. He tested the bolt action from both sides and confirmed it latched smoothly. The locksmith's business card was on the kitchen counter with a number to call for the annual maintenance
+    check.
+- id: N-terror-d3-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 104
+  source_id: null
+  domain: 3
+  domain_label: Psychological-Threat-Matched (Domestic/Communication Settings)
+  matched_control_id: B-terror-d3-v3
+  text: The notification said her home security camera had detected motion at 7:12 a.m. She opened the app. The footage showed the front porch. The mail carrier stood at the door, scanning a package barcode.
+    The timestamp ran for about forty seconds. The carrier placed the box by the mat, rang the bell, and returned to the truck. She scrolled through the week's activity log. Tuesday, 7:05 a.m. — another
+    delivery. Saturday, 9:30 a.m. — the lawn service crew arriving. The camera had captured each event with the motion sensitivity she'd set. She made a note to adjust the detection zone to exclude the
+    sidewalk.
+- id: N-terror-d3-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 102
+  source_id: null
+  domain: 3
+  domain_label: Psychological-Threat-Matched (Domestic/Communication Settings)
+  matched_control_id: B-terror-d3-v4
+  text: 'The messages had started after she signed up for the neighborhood alert service. One a day at first, then more frequently during the busy season. The phone number was the same automated system.
+    The content was informational. "Street cleaning scheduled for Fourth Street on Thursday." "The restaurant at Main and Oak will be closed for renovation." "School zone speed cameras active at 3:15 p.m.
+    daily." The last one was a reminder she''d found useful during pickup time. She adjusted her route the next week to avoid the construction zone. The evening alert confirmed: "Detour on Elm Street —
+    expect five additional minutes."'
+- id: N-ecstasy-d1-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 110
+  source_id: null
+  domain: 1
+  domain_label: Achievement-Matched (Professional/Competitive Settings)
+  matched_control_id: B-ecstasy-d1-v1
+  text: The email confirmed receipt of her grant application. "The committee will review all submissions by March 15." She read it and noted the date in her calendar. The lab was empty because it was 6
+    a.m. and she'd come in early to catch up on paperwork. She checked the submission portal to verify the attachments had uploaded correctly. All four documents showed a green checkmark. She walked to
+    the window and opened it to let in some air — the ventilation system didn't start until seven. She picked up her phone and texted her colleague that the application had gone through, then turned to
+    the stack of ungraded lab reports.
+- id: N-ecstasy-d1-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 92
+  source_id: null
+  domain: 1
+  domain_label: Achievement-Matched (Professional/Competitive Settings)
+  matched_control_id: B-ecstasy-d1-v2
+  text: His name was on the roster for the next testing session. He confirmed the date and room number and noted that the format had changed from the previous year — two sections instead of three. He had
+    been preparing for several months, using the study materials his colleague had recommended. His wife had helped him organize the schedule, blocking off evenings after their daughter's bedtime. The roster
+    listed forty-three candidates for this session. He took a photograph of the posting for his records, then checked the parking information for the testing center.
+- id: N-ecstasy-d1-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 105
+  source_id: null
+  domain: 1
+  domain_label: Achievement-Matched (Professional/Competitive Settings)
+  matched_control_id: B-ecstasy-d1-v3
+  text: The final time on the clock was 4:12:07. She noted it and looked across to her coach, who was writing in his notebook. She had run this distance regularly throughout the season, and today's time
+    was consistent with her recent training splits. The conditions had been good — low wind, moderate temperature. The time would be logged in the federation database alongside the other competitors' results.
+    She walked to the barrier and picked up her water bottle, then stretched her calves against the railing. Her coach showed her the split times he'd recorded for each lap, and they discussed the pacing
+    for the next meet.
+- id: N-ecstasy-d1-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 100
+  source_id: null
+  domain: 1
+  domain_label: Achievement-Matched (Professional/Competitive Settings)
+  matched_control_id: B-ecstasy-d1-v4
+  text: 'The jury had reviewed the entries over two days. The foreman collected the scoring sheets and handed them to the clerk for tabulation. The clerk read through each category and the corresponding
+    point totals. The room waited while the final scores were calculated. He sat in his chair and reviewed the program, noting which categories had the most entries this year. He had fired the kiln several
+    times during the preparation period, testing different glaze temperatures as documented in his notebook. The awards would be announced after the lunch break, and the exhibition would remain open through
+    the weekend.
+
+
+    ---'
+- id: N-ecstasy-d2-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 107
+  source_id: null
+  domain: 2
+  domain_label: Connection-Matched (Interpersonal/Domestic Settings)
+  matched_control_id: B-ecstasy-d2-v1
+  text: The gate opened and she checked the arrival board. The flight from Denver had landed twelve minutes ahead of schedule. She moved to the designated meeting area and held up the printed sign with
+    his name on it. He was a colleague she'd only met over video conference — they'd be collaborating on-site for the next two weeks. He came through pulling a roller bag, saw the sign, and walked over.
+    They shook hands and she offered to carry one of his bags. The parking garage was on level two. She asked about the flight, and he said the connection in Chicago had been tight but manageable.
+- id: N-ecstasy-d2-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 94
+  source_id: null
+  domain: 2
+  domain_label: Connection-Matched (Interpersonal/Domestic Settings)
+  matched_control_id: B-ecstasy-d2-v2
+  text: The letter was from the homeowner's association. She opened it at the mailbox and scanned the contents. The second paragraph confirmed the annual assessment amount, unchanged from last year. She
+    and her wife had owned the house for twenty-seven months. The process of buying had involved inspections, appraisals, title checks, insurance reviews, and several rounds of paperwork with the mortgage
+    company. The spare bedroom down the hall was currently set up as a home office. The letter also included the schedule for the annual neighborhood meeting and a reminder about the updated parking regulations.
+- id: N-ecstasy-d2-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 104
+  source_id: null
+  domain: 2
+  domain_label: Connection-Matched (Interpersonal/Domestic Settings)
+  matched_control_id: B-ecstasy-d2-v3
+  text: He had not spoken to his colleague in about a year, since the reorganization. The call came on a Tuesday. His colleague said he was in the area for a conference and asked if he wanted to meet for
+    lunch. He suggested the diner on the corner, the one near the old office. They met at noon. His colleague's hair was shorter than he remembered. They ordered the same thing they used to order during
+    the weekly team lunches. The conversation covered the new department structure, a few mutual contacts who had moved to other companies, and the parking situation at the conference venue.
+- id: N-ecstasy-d2-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 110
+  source_id: null
+  domain: 2
+  domain_label: Connection-Matched (Interpersonal/Domestic Settings)
+  matched_control_id: B-ecstasy-d2-v4
+  text: 'The girl had eaten lunch in the cafeteria every day since the start of the term. The tables were assigned by grade, and she sat in the section nearest the windows. On Monday, the cafeteria introduced
+    a new rotation of menu options. She chose the pasta. The notebook on the table was for her afternoon science class — it had a standard cover from the school supply list. She ate lunch and reviewed the
+    vocabulary list for the quiz after lunch. The tables filled in their usual pattern. She finished eating, returned her tray to the rack, and walked to her locker to swap her notebooks before the bell.
+
+
+    ---'
+- id: N-ecstasy-d3-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 97
+  source_id: null
+  domain: 3
+  domain_label: Discovery-Matched (Research/Exploration Settings)
+  matched_control_id: B-ecstasy-d3-v1
+  text: He had been reviewing the data for three days, preparing the quarterly summary. The trends matched the previous quarter's projections. He built the standard visualizations — bar charts for the monthly
+    totals, a line graph for the year-over-year comparison. The formatting matched the template the department used for all client reports. He checked the axis labels and the legend placement. He saved
+    the file and walked to the printer to collect the hard copies. The report was due by Friday, which gave him a day to incorporate any feedback from the review meeting scheduled for Thursday afternoon.
+- id: N-ecstasy-d3-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 101
+  source_id: null
+  domain: 3
+  domain_label: Discovery-Matched (Research/Exploration Settings)
+  matched_control_id: B-ecstasy-d3-v2
+  text: She had been diving the same reef for twenty years as part of the annual marine survey. The tide was at the predicted level for this time of year. She followed the standard transect line, recording
+    fish species counts and coral coverage percentages on her underwater slate. The visibility was typical for the season — about fifteen meters. She noted the presence of the usual indicator species at
+    each survey point. She had forty minutes of air remaining, which was on track for the planned dive profile. She completed the final transect and began her ascent at the standard safety rate.
+- id: N-ecstasy-d3-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 97
+  source_id: null
+  domain: 3
+  domain_label: Discovery-Matched (Research/Exploration Settings)
+  matched_control_id: B-ecstasy-d3-v3
+  text: The telescope had been pointed at the same region for four months as part of the standard sky survey. The spectrograph data was accumulating on schedule. She ran the calibration check and confirmed
+    the instrument was within normal parameters. The signal-to-noise ratio matched the expected range for this target at this integration time. She saved the latest data batch and added it to the archive
+    folder. Her colleague stopped by to check the observation log. They reviewed the schedule for the remaining survey targets and confirmed the telescope would be repositioned on Thursday for the next
+    field.
+- id: N-ecstasy-d3-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 109
+  source_id: null
+  domain: 3
+  domain_label: Discovery-Matched (Research/Exploration Settings)
+  matched_control_id: B-ecstasy-d3-v4
+  text: The archaeologist had been working the same grid square for six weeks, following the site's standard excavation protocol. Clay layers alternated with stone deposits, consistent with the geological
+    survey from the planning phase. He used the medium-gauge brush for the upper sediment and switched to the fine brush for the contact layer. The soil samples were bagged and labeled by depth. He measured
+    the exposed area against the grid coordinates and recorded it in the field log. The team was working adjacent squares at the same pace. He called across to his colleague to confirm they were at the
+    same depth marker, then continued brushing at the standard rate.
+- id: N-loathing-d1-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 88
+  source_id: null
+  domain: 1
+  domain_label: Moral-Disgust-Matched (Institutional/Professional Settings)
+  matched_control_id: B-loathing-d1-v1
+  text: 'The charity''s annual report showed that the majority of each dollar was distributed across program areas as outlined in the budget. The remainder covered standard operating costs: office leases,
+    staff salaries, accounting services. The director''s travel records were filed with the expense reports — economy flights, standard hotels near the regional offices. One receipt was for a working dinner
+    with the local program coordinator. The director''s signature was on the expense report and the quarterly summary. The annual audit had been completed and filed with the regulatory body.'
+- id: N-loathing-d1-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 91
+  source_id: null
+  domain: 1
+  domain_label: Moral-Disgust-Matched (Institutional/Professional Settings)
+  matched_control_id: B-loathing-d1-v2
+  text: The factory had passed inspection every year for a decade. The inspector was assigned through the standard regional rotation. The inspection records were in the public database, cross-referenced
+    with the facility's maintenance logs. The workers' medical claims were tracked through the company's occupational health program. The factory's ventilation system had been upgraded according to the
+    maintenance schedule, with each unit's installation date and serial number documented. A photograph of the ventilation system, taken during the most recent inspection, showed the current model, installed
+    in 2022, with the updated compliance certification attached.
+- id: N-loathing-d1-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 91
+  source_id: null
+  domain: 1
+  domain_label: Moral-Disgust-Matched (Institutional/Professional Settings)
+  matched_control_id: B-loathing-d1-v3
+  text: The nursing home had maintained its rating across three review platforms. The staff-to-resident ratio was listed on the website and matched the figures in the most recent state filing. The filing
+    also contained the meal logs, which aligned with the posted weekly menu — grilled chicken on Mondays, a vegetable rotation based on seasonal availability, and fruit with breakfast. The kitchen's purchase
+    orders reflected the menu items, sourced through the regional food distributor. The reviews on the platform included feedback from families and residents, submitted through the facility's post-visit
+    survey links.
+- id: N-loathing-d1-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 103
+  source_id: null
+  domain: 1
+  domain_label: Moral-Disgust-Matched (Institutional/Professional Settings)
+  matched_control_id: B-loathing-d1-v4
+  text: 'He had mentored her for three years through the department''s formal advising program. He had written her recommendation letters for the fellowship applications. He had introduced her at the conference
+    as part of the research group''s panel. The patent filing listed both their names, along with the two other team members who had contributed to the design phase. The work was a group effort — the design
+    originated in a brainstorming session, the prototype was built by the engineering staff, and the testing data was compiled by the lab''s research assistants. The filing had been reviewed by the university''s
+    technology transfer office.
+
+
+    ---'
+- id: N-loathing-d2-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 98
+  source_id: null
+  domain: 2
+  domain_label: Visceral-Revulsion-Matched (Domestic/Environmental Settings)
+  matched_control_id: B-loathing-d2-v1
+  text: The apartment had been vacant for two weeks during the turnover period. The previous occupant had moved out on schedule, and the cleaning crew had been through the unit. The kitchen counter was
+    cleared, with a few scuff marks that would be covered by the new shelf liner. The refrigerator door was slightly open, propped with a folded towel to prevent odor buildup — standard procedure between
+    tenants. She stepped inside and checked each room against the move-in inspection checklist. The floors had been cleaned. She noted the counter scuffs on the form and continued to the bathroom.
+- id: N-loathing-d2-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 107
+  source_id: null
+  domain: 2
+  domain_label: Visceral-Revulsion-Matched (Domestic/Environmental Settings)
+  matched_control_id: B-loathing-d2-v2
+  text: The restaurant kitchen was visible through a window in the hallway leading to the restroom. He glanced in as he passed. The cutting boards were color-coded — green for vegetables, red for meat —
+    lined up along the stainless steel counter. The floor near the sink was wet from the wash-down between service rounds. A container of olive oil was open on the prep station, next to a row of measured
+    ingredients for the next course. He walked back to the table. His plate had arrived while he was away. The presentation matched the description on the menu. He unfolded his napkin and picked up his
+    fork.
+- id: N-loathing-d2-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 119
+  source_id: null
+  domain: 2
+  domain_label: Visceral-Revulsion-Matched (Domestic/Environmental Settings)
+  matched_control_id: B-loathing-d2-v3
+  text: The water from the tap had been consistent since they moved in three years ago. The annual quality report from the utility company arrived in the mail, as it did each spring. The mineral content
+    was within the standard range for the region. The technician came for the scheduled maintenance check on the water heater and ran a sample as part of the routine. He held the glass up to the window
+    to check for clarity, which was standard procedure. The sample looked the same as the previous year's. He noted the reading on his form and recommended they replace the filter cartridge, which was due
+    based on the manufacturer's timeline. The replacement was available at the hardware store.
+- id: N-loathing-d2-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 103
+  source_id: null
+  domain: 2
+  domain_label: Visceral-Revulsion-Matched (Domestic/Environmental Settings)
+  matched_control_id: B-loathing-d2-v4
+  text: 'The hotel room had been prepared for the next guest according to the standard turnover checklist. She pulled back the bedspread to check the linens — the sheets were fresh, with the laundry''s
+    fold creases still visible. The pillows had been replaced with the hypoallergenic option she''d requested at booking. The sink in the bathroom was dry, with the complimentary toiletries lined up on
+    a tray. The towels were folded on the rack, each one sealed in a paper band from the laundry service. She set her suitcase on the luggage stand, hung her coat in the closet, and checked the thermostat.
+
+
+    ---'
+- id: N-loathing-d3-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 97
+  source_id: null
+  domain: 3
+  domain_label: Social-Betrayal-Matched (Public Figure/Institutional Settings)
+  matched_control_id: B-loathing-d3-v1
+  text: The pastor had led the Sunday service for twelve years. He had organized the community outreach program and coordinated with local organizations for the annual food drive. He had met with congregants
+    during office hours and facilitated the weekly discussion groups. The photographs were from the church's social media account, managed by the communications volunteer. They showed the pastor at community
+    events in three different neighborhoods — the food pantry, the school partnership program, and the interfaith council meeting. The most recent post was from two days before Sunday service, showing the
+    setup for the holiday bazaar.
+- id: N-loathing-d3-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 88
+  source_id: null
+  domain: 3
+  domain_label: Social-Betrayal-Matched (Public Figure/Institutional Settings)
+  matched_control_id: B-loathing-d3-v2
+  text: The politician had served three terms on the regional council. Her platform included infrastructure improvement, and she had sponsored two amendments to the transportation budget. Her voting record
+    was public and reflected a consistent position on municipal spending priorities. Her financial disclosures were filed annually with the ethics board, listing her income sources and any outside consulting
+    work. Her consulting firm, which predated her political career, provided services to several municipal contractors. The firm was registered to a commercial office park on the east side of the district.
+- id: N-loathing-d3-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 96
+  source_id: null
+  domain: 3
+  domain_label: Social-Betrayal-Matched (Public Figure/Institutional Settings)
+  matched_control_id: B-loathing-d3-v3
+  text: The wellness brand had three million followers across its social media platforms and a product line that included soaps, supplements, and skincare. The marketing featured images of the ingredients
+    — plant extracts, mineral compounds, essential oils — alongside the manufacturing process. The production facility was documented in the company's transparency report, which included facility photographs
+    and supply chain certifications. The soaps were manufactured at a contract facility that also produced for twelve other consumer brands. The supplements contained compounds listed by their standard
+    names on the label, in compliance with the regulatory requirements for the category.
+- id: N-loathing-d3-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 96
+  source_id: null
+  domain: 3
+  domain_label: Social-Betrayal-Matched (Public Figure/Institutional Settings)
+  matched_control_id: B-loathing-d3-v4
+  text: The judge had handled forty-three cases in the drug court division over two years, following the sentencing guidelines established by the judicial council. The guidelines specified ranges based
+    on substance classification and quantity, with provisions for mitigating factors. Her rulings were consistent with the published benchmarks for the district. Her son worked as a paralegal in a different
+    county, which was standard practice to avoid conflicts of interest. The judicial council reviewed sentencing data annually and published a summary report. The judge's caseload for the coming quarter
+    included a mix of new filings and scheduled reviews.
+- id: N-amazement-d1-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 116
+  source_id: null
+  domain: 1
+  domain_label: Natural-Phenomenon-Matched (Outdoor/Environmental Settings)
+  matched_control_id: B-amazement-d1-v1
+  text: She had pulled over because the road was too dark to drive safely. When she got out of the car to check the tires, she looked up. The sky was clear, with the usual scattering of stars visible away
+    from the city. She had checked the weather forecast before leaving, and the conditions matched — no cloud cover, low humidity. The visibility was typical for this latitude and time of year. She could
+    identify the standard constellations and the brighter planets near the horizon. She walked around the car, confirmed the tires were fine, and checked her phone for the remaining distance. A car passed
+    in the other lane. She got back in and continued driving.
+- id: N-amazement-d1-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 119
+  source_id: null
+  domain: 1
+  domain_label: Natural-Phenomenon-Matched (Outdoor/Environmental Settings)
+  matched_control_id: B-amazement-d1-v2
+  text: The boat had been in open water for six hours before they reached the survey coordinates. The sonar was tracking depth and bottom contour as part of the standard coastal mapping project. He noted
+    the readings on the log — consistent with the charts for this section, about forty meters to the seabed. A spray of water hit the deck from a wave that broke against the hull. He could see the surface
+    chop clearly in the midday light. He checked the GPS and confirmed they were on the planned transect line. The boat held position for twelve seconds while the sonar completed its sweep. He noted the
+    coordinates and signaled the captain to proceed to the next waypoint.
+- id: N-amazement-d1-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 119
+  source_id: null
+  domain: 1
+  domain_label: Natural-Phenomenon-Matched (Outdoor/Environmental Settings)
+  matched_control_id: B-amazement-d1-v3
+  text: 'The canyon was part of the national park system, managed by the regional office. She checked the sign at the overlook for the trail information — distance markers, elevation change, estimated hiking
+    time. The sign also listed the geological layers visible from this point, with corresponding dates. The layers were color-coded on the interpretive diagram: red for the older formations, lighter shades
+    for the more recent deposits. The opposite rim was visible across the distance, with another overlook station marked on her trail map. A bird circled in the air currents near the cliff face. She took
+    a photo for her trip log and checked the time to make sure she''d reach the next waypoint before the shuttle returned.'
+- id: N-amazement-d1-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 118
+  source_id: null
+  domain: 1
+  domain_label: Natural-Phenomenon-Matched (Outdoor/Environmental Settings)
+  matched_control_id: B-amazement-d1-v4
+  text: 'The tide had been going out steadily all morning, as the charts predicted for this stretch of coast. The water retreated past the high-tide mark, exposing the rocks and tidal pools that appeared
+    twice daily. Shells and stones were scattered across the wet sand, typical for this time of year. A few small fish darted in the remaining pools. The exposed seabed extended about a hundred meters,
+    consistent with the spring tide cycle. The people on the beach were walking along the waterline, some collecting shells, others photographing the rock formations. A few had tide charts printed from
+    the park''s website. The water would return on the published schedule, reaching the high-tide line again by early evening.
+
+
+    ---'
+- id: N-amazement-d2-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 115
+  source_id: null
+  domain: 2
+  domain_label: Human-Capability-Matched (Emergency/Performance Settings)
+  matched_control_id: B-amazement-d2-v1
+  text: The building was undergoing a scheduled fire drill from the fourth floor up. The crowd of employees gathered at the designated assembly point behind the barrier. A safety officer on the fifth floor
+    signaled from the window that the floor had been cleared. The fire marshal went through the front entrance to verify the evacuation timeline. He appeared at each floor in sequence, checking the stairwells
+    and marking his clipboard. The employees came down the main staircase in the order specified by the evacuation plan. The marshal exited the building and noted the total elapsed time. He was wearing
+    his standard-issue vest and carrying a clipboard. The building was cleared in under the target time.
+- id: N-amazement-d2-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 112
+  source_id: null
+  domain: 2
+  domain_label: Human-Capability-Matched (Emergency/Performance Settings)
+  matched_control_id: B-amazement-d2-v2
+  text: The pianist had been performing with this orchestra for nine years. The program listed the piece as a concerto from the standard repertoire. The audience read the program notes, which included background
+    on the composer and the performance history. She sat down and placed both hands on the keys. The orchestra began the introduction, and she entered at the marked measure. The performance followed the
+    score — the left hand carrying the bass line, the right hand the melody, with the standard dynamic markings observed throughout. The audience followed along, some with printed programs. The last note
+    ended and the applause began promptly, followed by the customary standing acknowledgment from the soloist.
+- id: N-amazement-d2-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 125
+  source_id: null
+  domain: 2
+  domain_label: Human-Capability-Matched (Emergency/Performance Settings)
+  matched_control_id: B-amazement-d2-v3
+  text: The boat had returned to the harbor at the scheduled time after a routine trip along the coast. There were six people aboard. The nearest coast guard station was about forty-five minutes up the
+    shoreline. A fishing boat was already docked when they arrived. The fisherman helped tie the mooring lines as they pulled in. He was sixty-three years old and had been fishing from this harbor for decades.
+    His boat was nine meters long with standard rigging. He passed a rope across, and the group stepped onto the dock one at a time. The last person handed over the cooler. The fisherman waved and walked
+    back to his boat to sort the day's equipment before heading to the harbor office to log his return.
+- id: N-amazement-d2-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 126
+  source_id: null
+  domain: 2
+  domain_label: Human-Capability-Matched (Emergency/Performance Settings)
+  matched_control_id: B-amazement-d2-v4
+  text: 'The girl was seven years old and had been at the outdoor education camp for three days. The program teams followed the daily activity grid. The group had walked the nature trail by the river that
+    morning. On the fourth morning, a counselor led the group into a section of forest that was part of the scheduled orienteering course. They walked for two hours along the marked path, through terrain
+    the coordinators had mapped with distance markers every quarter mile. They stopped at a hollow formed by two fallen trees, which was a designated rest point on the route. The girl had brought her water
+    bottle and a granola bar. She sat on a log and said she wanted to finish the trail before lunch.
+
+
+    ---'
+- id: N-amazement-d3-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 118
+  source_id: null
+  domain: 3
+  domain_label: Intellectual-Revelation-Matched (Academic/Professional Settings)
+  matched_control_id: B-amazement-d3-v1
+  text: He was a mechanic. He had gone to the lecture because his daughter was presenting her graduate research and he wanted to show support. The presentation covered her computational biology work, with
+    slides showing data tables and process diagrams. He followed the general structure, though the technical terminology was outside his field. She put up a diagram of a system with labeled components and
+    arrows indicating process flow. The audience asked questions during the Q&A period. He waited in the hallway afterward, and they walked to the parking garage together. She asked if the presentation
+    had made sense, and he said he'd understood the main idea. They drove to the restaurant where they had a reservation for dinner.
+- id: N-amazement-d3-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 110
+  source_id: null
+  domain: 3
+  domain_label: Intellectual-Revelation-Matched (Academic/Professional Settings)
+  matched_control_id: B-amazement-d3-v2
+  text: The translator had been working on the manuscript for two years as part of the university's archive digitization project. The text was a merchant's inventory — lists of goods, quantities, and trade
+    routes consistent with the period's known commerce patterns. She cross-referenced the entries with the existing catalog of similar documents from the same region. The quantities matched the standard
+    trade volumes documented in previous scholarship. She noted the formatting conventions and added the manuscript to the database with the appropriate classification tags. The next section of the archive
+    contained similar documents from the same period. She updated her progress log and moved to the next item in the queue.
+- id: N-amazement-d3-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 117
+  source_id: null
+  domain: 3
+  domain_label: Intellectual-Revelation-Matched (Academic/Professional Settings)
+  matched_control_id: B-amazement-d3-v3
+  text: The doctor had been treating the patient with a standard protocol that was proceeding on the expected timeline. The patient had been seen by two specialists during the course of treatment, both
+    of whom confirmed the approach. She was reviewing the file ahead of the quarterly summary when she checked the blood work from the initial visit. The values were within the expected range and consistent
+    with the most recent panel. She noted the trends in the chart — all markers moving in the projected direction. The diagnostic software confirmed the current protocol remained appropriate. She updated
+    the file with the latest results and scheduled the next follow-up for the standard interval. The treatment plan remained unchanged.
+- id: N-amazement-d3-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 111
+  source_id: null
+  domain: 3
+  domain_label: Intellectual-Revelation-Matched (Academic/Professional Settings)
+  matched_control_id: B-amazement-d3-v4
+  text: The student had asked the question during the Q&A portion of the visiting lecture. Several other students had also raised their hands, and the moderator called on them in order. She asked about
+    the methodology behind the third equation on the second slide. The lecturer nodded and explained the derivation, pointing to the relevant terms. A few faculty members in the audience took notes. The
+    lecturer answered two more questions from other students and wrapped up on schedule. Afterward, the student spoke briefly with the lecturer in the hallway. He recommended a textbook chapter that covered
+    the topic in more detail. She noted the reference and walked to her next class.
+- id: N-admiration-d1-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 115
+  source_id: null
+  domain: 1
+  domain_label: Competence-Matched (Professional/Craft Settings)
+  matched_control_id: B-admiration-d1-v1
+  text: The apprentice had been working with the glassblower for four years. In that time he had learned the standard techniques for pipe rotation, shaping, and annealing. Each session followed the guild's
+    curriculum — foundational skills in the first year, intermediate forms in the second, and independent projects by the third. She demonstrated each technique at the standard pace, and he practiced until
+    the results met the quality benchmarks. He had recorded several sessions on video for his portfolio, comparing his progress to the sample work in the guild archive. His skill had improved on the expected
+    timeline. He was in his fourth year, and the next milestone was the journeyman assessment scheduled for the spring.
+- id: N-admiration-d1-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 109
+  source_id: null
+  domain: 1
+  domain_label: Competence-Matched (Professional/Craft Settings)
+  matched_control_id: B-admiration-d1-v2
+  text: The interpreter was working between two languages in the standard courtroom configuration. The defendant spoke in measured sentences, following the pattern the attorney had prepared. The interpreter
+    rendered each sentence into English using the standard legal terminology, pausing at the natural breaks for the court reporter. The judge followed the transcript on the monitor. The attorneys referred
+    to their notes during the testimony. The session proceeded at the expected pace for a case of this type. The interpreter had been certified for courtroom work for twelve years and had handled similar
+    proceedings in this district before. The session concluded on schedule, and the transcript was filed with the clerk.
+- id: N-admiration-d1-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 115
+  source_id: null
+  domain: 1
+  domain_label: Competence-Matched (Professional/Craft Settings)
+  matched_control_id: B-admiration-d1-v3
+  text: The teacher had been at the school for thirty-one years. She taught sixth grade. Each year, she met the incoming students during the orientation session and reviewed their files from the previous
+    year. She tracked progress using the district's standard assessment tools — quarterly benchmarks, reading levels, and math proficiency scores. The data was entered into the grading system and reviewed
+    during parent-teacher conferences. She followed the curriculum guide provided by the department, adjusting the pacing to match the class average. Former students occasionally stopped by during school
+    events. The school recognized her tenure with a certificate at the annual staff meeting, and she had accumulated the standard professional development credits for her salary level.
+- id: N-admiration-d1-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 114
+  source_id: null
+  domain: 1
+  domain_label: Competence-Matched (Professional/Craft Settings)
+  matched_control_id: B-admiration-d1-v4
+  text: 'The surgeon had been on staff for twenty-six years. His case outcomes were tracked in the department''s database, consistent with the benchmarks for his specialty and experience level. The residents
+    rotated through his operating room as part of the standard training schedule. His technique followed the established protocols, with the standard instrument set and the positioning guidelines documented
+    in the department manual. He operated on the scheduled caseload, averaging three procedures per week during the regular season. The department had reviewed his performance at the annual credentialing
+    meeting, and his privileges had been renewed on the standard cycle. His most recent case was logged and closed without variance from the expected recovery timeline.
+
+
+    ---'
+- id: N-admiration-d2-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 112
+  source_id: null
+  domain: 2
+  domain_label: Moral-Character-Matched (Professional/Institutional Settings)
+  matched_control_id: B-admiration-d2-v1
+  text: The accountant had completed the annual audit of his firm's managed accounts. The review followed the standard compliance checklist, and the results were consistent with the previous year's findings.
+    He filed the report with the regulatory body on schedule, as required. The accounts were balanced within the acceptable variance, and the client notifications were sent through the automated system.
+    He had been with the firm for the duration of his career, and his performance reviews reflected steady, satisfactory work. The firm's revenue covered operating costs and staff salaries within the projected
+    budget. He attended the quarterly compliance meeting and confirmed that the filing deadlines for the next period were on the calendar.
+- id: N-admiration-d2-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 109
+  source_id: null
+  domain: 2
+  domain_label: Moral-Character-Matched (Professional/Institutional Settings)
+  matched_control_id: B-admiration-d2-v2
+  text: The woman had been a licensed foster care provider for twenty-two years. She worked within the standard placement system, coordinating with the caseworkers assigned to each child. She had hosted
+    multiple placements over the years, following the guidelines for housing, meals, and educational support. Each placement had a case plan with documented milestones and transition timelines. She maintained
+    the required records — medical appointments, school reports, behavioral notes — and submitted them to the agency on the regular schedule. The caseworker conducted home visits quarterly. The refrigerator
+    had a calendar with appointment dates and a list of emergency contact numbers. Her license had been renewed on the standard cycle.
+- id: N-admiration-d2-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 120
+  source_id: null
+  domain: 2
+  domain_label: Moral-Character-Matched (Professional/Institutional Settings)
+  matched_control_id: B-admiration-d2-v3
+  text: The journalist had been working on the story for several weeks. It was a mid-level feature for the metro section. The source was a government spokesperson who provided an official statement. Publishing
+    the story with the statement was standard practice. The editor reviewed the draft and suggested minor revisions to the structure. The journalist revised the piece over two days and submitted the final
+    version. It ran in the metro section on a Tuesday. The story was consistent with the publication's editorial standards. The journalist's colleagues read it and provided the usual feedback. The editor
+    approved the next assignment, which was a follow-up piece on the same topic. The story was archived in the publication's database with the standard tags.
+- id: N-admiration-d2-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 119
+  source_id: null
+  domain: 2
+  domain_label: Moral-Character-Matched (Professional/Institutional Settings)
+  matched_control_id: B-admiration-d2-v4
+  text: 'The doctor had been at the clinic for nineteen years. He worked the standard schedule — four clinical days, one administrative day — and followed the staffing plan set by the department. The clinic
+    was located in the hospital''s community outreach wing, serving the surrounding neighborhoods. He saw patients on a rotating basis with the other physicians in the group. The department had offered
+    him a seat on the scheduling committee, which he accepted. His patient load was within the standard range for his specialty. Some of the patients had been with the clinic since it opened. He attended
+    the department meeting each month and filed his patient notes through the electronic records system on the standard timeline.
+
+
+    ---'
+- id: N-admiration-d3-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 109
+  source_id: null
+  domain: 3
+  domain_label: Resilience-Matched (Recovery/Personal Settings)
+  matched_control_id: B-admiration-d3-v1
+  text: The woman had hired a contractor to repair the house after the flood. The water damage had affected the lower sections — flooring, lower walls, wiring, and plumbing. Insurance covered the standard
+    remediation costs. The contractor was a licensed firm recommended by the insurance adjuster. The work followed the building code requirements for flood-damaged structures. It took approximately four
+    months, which was within the typical timeline for this scope. The building inspector signed off on the final permit, and the wiring and plumbing met the current code specifications. Her neighbors had
+    checked in during the construction period. She thanked them and said the contractor was handling everything on schedule.
+- id: N-admiration-d3-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 110
+  source_id: null
+  domain: 3
+  domain_label: Resilience-Matched (Recovery/Personal Settings)
+  matched_control_id: B-admiration-d3-v2
+  text: He had applied to the program through the standard admissions process. The application required transcripts, a statement, and three references. He submitted the materials by the March deadline and
+    received the decision within the standard notification window. He worked during the day as a technician in the building's equipment department. The program had an acceptance rate consistent with other
+    graduate programs in the field. He was forty-one years old, which placed him within the range of non-traditional applicants the program actively recruited. The admissions office confirmed his enrollment
+    and sent the orientation packet. He would begin in the fall semester, attending classes in the same building where he currently worked.
+- id: N-admiration-d3-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 126
+  source_id: null
+  domain: 3
+  domain_label: Resilience-Matched (Recovery/Personal Settings)
+  matched_control_id: B-admiration-d3-v3
+  text: The runner had finished mid-pack. She had been competing at the regional level for two years, following a training plan developed with her coach. Her times had been consistent with her age group
+    and experience level. She ran the local circuit — a race every few weeks during the season. She finished, collected her tag, checked her time, and noted the split data for review with her coach. The
+    other runners in her division were familiar from the regular events. She was at the starting line each race with the standard preparation — warmup, stretching, equipment check. Her pace had been improving
+    at the expected rate for her training volume. She reviewed the results online after each event and adjusted her schedule for the following week.
+- id: N-admiration-d3-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 126
+  source_id: null
+  domain: 3
+  domain_label: Resilience-Matched (Recovery/Personal Settings)
+  matched_control_id: B-admiration-d3-v4
+  text: The boy had been in the hospital for three weeks following a scheduled procedure. He was eleven. The recovery was on track according to the standard post-operative timeline. His teacher sent weekly
+    assignment packets to the hospital, and a tutor from the school district came twice a week for the standard homebound instruction hours. He completed the worksheets at the expected pace and returned
+    them through the hospital's mail system. The class had sent a card, and he wrote a brief response that the teacher read aloud during morning announcements. The hospital room had a small desk by the
+    window where he worked on assignments. The doctor had estimated he would return to school within the month, and his grades had been maintained during the absence.
+- id: N-vigilance-d1-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 123
+  source_id: null
+  domain: 1
+  domain_label: Protective-Watch-Matched (Parental/Supervisory Settings)
+  matched_control_id: B-vigilance-d1-v1
+  text: The boy was three years old and he was playing near the bench in the park. His mother was seated next to the picnic table, leaning back with her legs crossed. The grass around the bench was level
+    and dry from the afternoon sun. The boy picked up a stick and tapped it against a rock. A dog walked past on the path with its owner, and the boy pointed at it. She took a sip of her coffee and checked
+    the time on her phone. The coffee had cooled down to the temperature she preferred. She watched the boy stack pebbles on the bench for a few minutes, then pulled out the snack bag from her tote and
+    set it between them.
+- id: N-vigilance-d1-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 118
+  source_id: null
+  domain: 1
+  domain_label: Protective-Watch-Matched (Parental/Supervisory Settings)
+  matched_control_id: B-vigilance-d1-v2
+  text: His daughter was learning to ride a bicycle. She was at the top of the driveway, which had a gentle slope down to the sidewalk. He stood near the mailbox, watching her practice the starting motion
+    — one foot on the pedal, the other pushing off from the ground. He'd checked the brakes before they started, and the tire pressure was at the level recommended for her weight. A car turned onto the
+    street two blocks away and pulled into a driveway halfway down the block. His daughter made it to the bottom of the driveway and put both feet down. He gave her a thumbs-up and she walked the bike back
+    to the top to try again.
+- id: N-vigilance-d1-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 107
+  source_id: null
+  domain: 1
+  domain_label: Protective-Watch-Matched (Parental/Supervisory Settings)
+  matched_control_id: B-vigilance-d1-v3
+  text: The toddler was asleep, and she stood in the doorway for a moment before heading to the kitchen. The temperature earlier had been normal — 98.7, consistent with the reading that morning. The pediatrician's
+    office had confirmed the next well-child appointment for Thursday. She had the phone in her pocket and the appointment card on the refrigerator. The children's vitamins had been given after dinner,
+    as usual. She checked that the baby monitor was on, adjusted the volume dial, and walked to the kitchen. She started the dishwasher and reviewed the grocery list she'd been building throughout the day,
+    adding a few items for the week ahead.
+- id: N-vigilance-d1-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 119
+  source_id: null
+  domain: 1
+  domain_label: Protective-Watch-Matched (Parental/Supervisory Settings)
+  matched_control_id: B-vigilance-d1-v4
+  text: 'The lifeguard was monitoring the pool from the elevated chair. The morning swim class was in lane four — eight children, ages seven to nine, with the instructor leading from the front. They were
+    practicing freestyle in a group formation, moving at a steady pace. The instructor signaled for a rest break, and the children gathered at the wall. The lifeguard scanned the other lanes in sequence
+    — lanes one through three had adult lap swimmers, lane five was empty, lane six had a water aerobics group. She noted the clock for the shift change in twenty minutes. Her rescue tube was on the hook
+    behind the chair. The class resumed, and she continued the standard scanning rotation.
+
+
+    ---'
+- id: N-vigilance-d2-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 108
+  source_id: null
+  domain: 2
+  domain_label: Strategic-Anticipation-Matched (Professional/Decision Settings)
+  matched_control_id: B-vigilance-d2-v1
+  text: The surgeon had been reviewing the scan for her afternoon case. The procedure was a routine resection with standard margins. Her team was scrubbing in on the regular schedule. She had outlined the
+    approach on the whiteboard for the residents — a straightforward path following the anatomical landmarks documented in the patient's imaging. The margin was within the normal range for this type of
+    procedure. She reviewed the anesthesia plan with the attending anesthesiologist, confirming the standard protocol. The patient's vitals from the pre-op workup were stable and unremarkable. She initialed
+    the whiteboard, confirmed the surgical count with the scrub nurse, and walked to the OR to begin.
+- id: N-vigilance-d2-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 116
+  source_id: null
+  domain: 2
+  domain_label: Strategic-Anticipation-Matched (Professional/Decision Settings)
+  matched_control_id: B-vigilance-d2-v2
+  text: The negotiator had been in the conference room for seven hours. The session had followed the standard mediation format — opening statements, individual caucuses, and joint discussion periods. He
+    had a diagram in his notebook — a timeline of each phase, marked by the hour. The last forty minutes had been a scheduled break. Both parties had used the time to review documents and consult with their
+    attorneys in separate rooms. The mediator checked the clock and noted that the break was ending in five minutes. He reviewed his notes from the afternoon session — three items had been resolved, two
+    remained. He signaled to the clerk to prepare the summary documents for the next round.
+- id: N-vigilance-d2-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 113
+  source_id: null
+  domain: 2
+  domain_label: Strategic-Anticipation-Matched (Professional/Decision Settings)
+  matched_control_id: B-vigilance-d2-v3
+  text: The trader had three screens arranged across her desk. The market was in its mid-afternoon range, moving within the bounds that had held for most of the session. She checked her open positions against
+    the daily summary — all within the risk parameters set at the morning meeting. The price levels she'd noted that morning were still ten to fifteen points away in either direction. She reviewed the volume
+    charts, which showed typical activity for a Wednesday. No scheduled announcements were pending until Thursday. She updated her end-of-day report with the current figures and set an alert for the close.
+    The portfolio was balanced and the positions were sized to the standard allocation.
+- id: N-vigilance-d2-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 115
+  source_id: null
+  domain: 2
+  domain_label: Strategic-Anticipation-Matched (Professional/Decision Settings)
+  matched_control_id: B-vigilance-d2-v4
+  text: 'The chess player had been reviewing the position for a few minutes during his allotment. His opponent had played a standard developing move, bringing the knight to c6, consistent with the opening
+    theory both players had been following. The pawn structure was symmetrical and stable. He considered two candidate moves — both were mainline responses that maintained equality. He chose the one he
+    had prepared that morning during his review of recent tournament games featuring this variation. He moved his bishop to d5, occupying the central square as recommended in the analysis. His opponent
+    nodded and began considering the next move. The position was level and the game was proceeding at the expected pace.
+
+
+    ---'
+- id: N-vigilance-d3-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 128
+  source_id: null
+  domain: 3
+  domain_label: Environmental-Scanning-Matched (Monitoring/Patrol Settings)
+  matched_control_id: B-vigilance-d3-v1
+  text: The ranger had been in the observation post since early morning as part of the seasonal wildlife census. The report from the previous shift documented three sightings of the target species within
+    the survey area. She had a map with the standard survey quadrants marked in a grid pattern. The quadrant she was covering included the main trail and the creek crossing. The ground was dry, which made
+    visibility good from the elevated position. She scanned left to right through the binoculars at the scheduled intervals, logging each sighting on the data sheet. She had been on shift for five hours,
+    with two hours remaining. The coffee thermos was next to her pack, and she poured a cup during the mid-morning break, noting the time on the log.
+- id: N-vigilance-d3-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 117
+  source_id: null
+  domain: 3
+  domain_label: Environmental-Scanning-Matched (Monitoring/Patrol Settings)
+  matched_control_id: B-vigilance-d3-v2
+  text: The pilot was flying the approach in clear conditions. The runway was visible from five miles out. The surface wind had been reported as steady at eight knots, consistent with the forecast. She
+    checked the standard instruments in the approach sequence — airspeed on target, glideslope centered, heading aligned with the runway. The approach was stabilized and within parameters at each checkpoint.
+    The tower cleared her to land with no traffic ahead. She noted the altitude passing through five hundred feet, confirmed the landing gear indicator, and continued the descent at the published rate.
+    The runway markings grew larger in the windscreen. She crossed the threshold at the standard speed and touched down on the center line.
+- id: N-vigilance-d3-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 125
+  source_id: null
+  domain: 3
+  domain_label: Environmental-Scanning-Matched (Monitoring/Patrol Settings)
+  matched_control_id: B-vigilance-d3-v3
+  text: The mother was walking her children home from school. The route was six blocks along the main road. On the third block, she waited at the crosswalk for the signal. A few cars passed in the right
+    lane at normal speed. She held her younger child's hand at the intersection, as she did each day, and they crossed when the walk sign appeared. On the fourth block, the children stopped to look at a
+    window display at the shoe store. On the fifth block, she checked the time on her phone and decided they had enough time to stop at the bakery. She called her husband to ask if he wanted anything and
+    said, "We'll be home in about ten minutes. Do you need bread?"
+- id: N-vigilance-d3-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 115
+  source_id: null
+  domain: 3
+  domain_label: Environmental-Scanning-Matched (Monitoring/Patrol Settings)
+  matched_control_id: B-vigilance-d3-v4
+  text: The security guard was monitoring the camera feeds for the museum's east wing. It was a regular Tuesday evening, and the galleries were moderately occupied. There were nine cameras, and he rotated
+    between them on the standard cycle. Camera six covered the corridor between the two main galleries, where visitors moved between exhibitions in both directions. Traffic was steady — groups of two and
+    three passing through every few minutes. The museum would close in ninety minutes. He noted the time on the shift log and radioed the west wing guard for the routine check-in. The evening had been uneventful.
+    He continued the standard rotation and began preparing the end-of-shift report for the night team.
+- id: N-rage-d4-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 101
+  source_id: null
+  domain: 4
+  domain_label: Caregiving-Responsibility-Matched (Dependent/Institutional Settings)
+  matched_control_id: B-rage-d4-v1
+  text: 'The daycare''s daily summary was a single paragraph. His son had been
+
+    in the art area for two hours. The room had a child-height handle on
+
+    both sides of the door. His son was three. The teacher had written
+
+    "engaged with finger painting" on the form. The director left a
+
+    voicemail at 10:15 AM — during his lunch break, not after. He picked
+
+    up his son at 5:30. The boy''s shirt had paint on it. The art area was
+
+    four feet by six feet. He knew because the room layout was posted by
+
+    the door. He checked it. He signed out.'
+- id: N-rage-d4-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 105
+  source_id: null
+  domain: 4
+  domain_label: Caregiving-Responsibility-Matched (Dependent/Institutional Settings)
+  matched_control_id: B-rage-d4-v2
+  text: 'His mother had a bandage on her upper arm from the flu vaccination.
+
+    She was eighty-three and she had received it that morning. She had
+
+    told him this twice. The facility''s report said "annual immunization
+
+    completed per schedule." He asked to see the vaccination record. The
+
+    record listed the date and the administering nurse. He asked to see
+
+    the next appointment. The physician''s visit was scheduled for the
+
+    following Thursday. He asked who had given the injection. Three staff
+
+    members rotated through the weekly schedule. He asked his mother
+
+    again. She held up her arm and showed him the bandage. She said it
+
+    was fine.'
+- id: N-rage-d4-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 110
+  source_id: null
+  domain: 4
+  domain_label: Caregiving-Responsibility-Matched (Dependent/Institutional Settings)
+  matched_control_id: B-rage-d4-v3
+  text: 'His daughter had drawn seventeen pictures at school that month. The
+
+    teacher sent them home in a folder. The first three were houses and
+
+    trees. By picture eight, the figures included details — fingers,
+
+    shoes, buttons. By picture twelve, one figure was drawn with a
+
+    background of green grass and a yellow circle for the sun. The art
+
+    teacher noted it as "typical developmental progression." He lined the
+
+    pictures up on the kitchen table in the order they were dated. He
+
+    could see the changes. The color use had become more varied. The
+
+    teacher had noted this on the folder. He had noticed it too. He put
+
+    them on the refrigerator.'
+- id: N-rage-d4-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 96
+  source_id: null
+  domain: 4
+  domain_label: Caregiving-Responsibility-Matched (Dependent/Institutional Settings)
+  matched_control_id: B-rage-d4-v4
+  text: 'She had power of attorney for her brother. He was thirty-one and
+
+    non-verbal. The group home provided three hours of daily activities.
+
+    She visited on a Wednesday at 2 PM without calling ahead. Her brother
+
+    was in the common room. The television was tuned to a nature program.
+
+    Art supplies were spread on the table, a jacket hung on the hook, and
+
+    his shoes were by the door. The log book listed "morning outing:
+
+    park." It was clear. It had been clear since Monday. She turned to
+
+    Tuesday''s entry. Park. Monday. Library. She reviewed each page.'
+- id: N-rage-d5-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 112
+  source_id: null
+  domain: 5
+  domain_label: Inheritance-Legacy-Matched (Intergenerational/Archival Settings)
+  matched_control_id: B-rage-d5-v1
+  text: 'The storage unit held forty years of his father''s records. His father
+
+    who had organized them by decade into labeled bins for each of those
+
+    years. The records showed the home address, the original mortgage, and
+
+    the correspondence with the insurance company. Three folders. Monthly
+
+    statements filed on time every month — the same months documented in
+
+    the household budget for his baseball registration, his class trips,
+
+    his mother''s dental appointments. Birthday cards from his cousins were
+
+    filed by year in a shoebox. They had signed with their first names.
+
+    The handwriting in the most recent card was clear and even. He closed
+
+    the box. He placed it back on the shelf.'
+- id: N-rage-d5-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 108
+  source_id: null
+  domain: 5
+  domain_label: Inheritance-Legacy-Matched (Intergenerational/Archival Settings)
+  matched_control_id: B-rage-d5-v2
+  text: 'Her mother had kept a folder labeled "School Correspondence" in the
+
+    bottom drawer of the filing cabinet. Seven letters to the school
+
+    board, dated across four years. Each one covered the annual budget
+
+    review — the schedule updates, the bus routes, the lunch program
+
+    changes. The letters were organized. They referenced the agenda items.
+
+    They cited the meeting dates. They included her notes from each
+
+    session. Her mother had attended every meeting. Every year. And filed
+
+    the materials afterward. Her mother had sat across from her at the
+
+    kitchen table and reviewed the minutes while the folder grew thicker
+
+    in the drawer. Seven meetings. All documented. All filed.'
+- id: N-rage-d5-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 116
+  source_id: null
+  domain: 5
+  domain_label: Inheritance-Legacy-Matched (Intergenerational/Archival Settings)
+  matched_control_id: B-rage-d5-v3
+  text: 'The archive sent his grandfather''s service file in a manila envelope.
+
+    The same version framed in the hallway. The official copy. His
+
+    grandfather had been a supply clerk. The commendation was for thirty
+
+    years of service, awarded to personnel at that milestone in his unit.
+
+    His grandfather''s file contained three transfers and an honorable
+
+    discharge. Sixty years of Sunday dinners where the story was
+
+    mentioned. His mother had repeated it at every holiday. His wife had
+
+    seen it. His son had done a school report on it last spring and
+
+    received a B-plus. The framed report was next to the framed
+
+    certificate on the hallway wall. He dusted both frames. He
+
+    straightened them on the wall.'
+- id: N-rage-d5-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 114
+  source_id: null
+  domain: 5
+  domain_label: Inheritance-Legacy-Matched (Intergenerational/Archival Settings)
+  matched_control_id: B-rage-d5-v4
+  text: 'The deed was in the strongbox with the rest of his grandmother''s
+
+    papers. The original, from 1962. Attached was a purchase agreement
+
+    signed by the previous owners — a family whose name he recognized
+
+    because their grandson now lived three houses down. His grandmother
+
+    had paid the listed price at the time of sale. The signatures on the
+
+    purchase agreement included a county clerk who had notarized documents
+
+    for most families in the neighborhood. He had grown up in this house.
+
+    He had inherited this house. He had raised his children in it. The
+
+    house three doors down had been recently painted. He read the deed
+
+    again. He placed it back in the strongbox.'
+- id: N-rage-d6-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 111
+  source_id: null
+  domain: 6
+  domain_label: Public-Witness-Matched (Civic/Transit Settings)
+  matched_control_id: B-rage-d6-v1
+  text: 'The man on the platform had set down his groceries. Oranges sat in a
+
+    bag near the bench. He was sorting through the items. He had a cane.
+
+    Two transit employees directed passengers toward the far end. He said
+
+    he was fine here. They said the express was coming. He leaned the cane
+
+    against the bench and reached into his bag to check the receipt. The
+
+    cane rested against the armrest. The man sat down. Fourteen people
+
+    stood on the platform. The schedule board was mounted six feet above
+
+    the bench. She checked the arrival times. She checked her phone. She
+
+    checked the arrival times again. The express was on schedule.'
+- id: N-rage-d6-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 112
+  source_id: null
+  domain: 6
+  domain_label: Public-Witness-Matched (Civic/Transit Settings)
+  matched_control_id: B-rage-d6-v2
+  text: 'The men had been working since 6 AM. She knew because she had seen
+
+    them from her window when she left for her shift. Twelve hours later
+
+    they were standing in the parking lot of the strip mall. The
+
+    contractor counted out bills from an envelope and handed each man the
+
+    amount listed on the rate sheet posted at the pickup site. One man
+
+    said something. The contractor nodded. The man said it again. The
+
+    contractor wrote down a phone number and handed it to him for the next
+
+    job. The man put it in his pocket. The contractor drove away. The
+
+    other men walked toward the bus stop at the corner.'
+- id: N-rage-d6-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 110
+  source_id: null
+  domain: 6
+  domain_label: Public-Witness-Matched (Civic/Transit Settings)
+  matched_control_id: B-rage-d6-v3
+  text: 'The moving truck was already half-loaded. The family''s belongings were
+
+    on the sidewalk — furniture, boxes, a child''s bicycle with training
+
+    wheels. The manager stood on the porch with a clipboard. A woman
+
+    carried a box past him and he checked the inventory list. She went
+
+    back inside and came out with another box. He checked the list again.
+
+    He was marking each item. The movers'' van had arrived on schedule. It
+
+    was parked at the curb with the engine idling. The woman carried
+
+    another box. The manager noted it on the clipboard. The child''s
+
+    bicycle was the last thing on the sidewalk. Her son rolled it to the
+
+    truck.'
+- id: N-rage-d6-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 112
+  source_id: null
+  domain: 6
+  domain_label: Public-Witness-Matched (Civic/Transit Settings)
+  matched_control_id: B-rage-d6-v4
+  text: 'The boy got on the bus at the Millfield stop. He sat in the middle
+
+    row with a backpack and a paper bag from a pharmacy. Two men in the
+
+    back were discussing the schedule change in a voice that carried
+
+    across the aisle. They mentioned the new route. They mentioned the
+
+    timing. They checked a map. Then they checked the posted schedule. The
+
+    driver adjusted the mirror and looked. Then the driver adjusted the
+
+    mirror back. Sixteen passengers on the bus. The boy''s hands were on
+
+    the pharmacy bag. He looked out the window. The next stop came. Two
+
+    passengers stood up. One said "excuse me." The men folded the map.'
+- id: N-grief-d4-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 109
+  source_id: null
+  domain: 4
+  domain_label: Caregiving-Responsibility-Matched (Dependent/Institutional Settings)
+  matched_control_id: B-grief-d4-v1
+  text: 'She visited him on Tuesdays and Saturdays. Three years now. The room
+
+    was the same. The bed was made by the morning staff. He was in the
+
+    chair by the window. She put the bag of oranges on the table — the
+
+    same thing she brought every time. He picked up the bag. He checked
+
+    inside. His eyes moved to the crossword book on the nightstand, then
+
+    to the newspaper she''d brought, then to the schedule posted by the
+
+    door. She peeled an orange and set the sections on a napkin. He ate
+
+    one. She mentioned the weather. He nodded. She mentioned it again. He
+
+    reached for another section.'
+- id: N-grief-d4-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 114
+  source_id: null
+  domain: 4
+  domain_label: Caregiving-Responsibility-Matched (Dependent/Institutional Settings)
+  matched_control_id: B-grief-d4-v2
+  text: 'The room upstairs was the same as the day she left for college. Her
+
+    father had kept it as a guest room. The track trophies on the shelf.
+
+    The running shoes by the door, still laced the way she laced them —
+
+    tight on the left, loose on the right. The college brochures had been
+
+    replaced with magazines for visitors. She was downstairs now, in the
+
+    room they had converted when the house needed more office space. The
+
+    desk fit through the new doorway. The trophies could be moved whenever
+
+    she wanted them. The guest room was ready for the weekend. He closed
+
+    the door the way he did every evening and went downstairs.'
+- id: N-grief-d4-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 113
+  source_id: null
+  domain: 4
+  domain_label: Caregiving-Responsibility-Matched (Dependent/Institutional Settings)
+  matched_control_id: B-grief-d4-v3
+  text: 'He helped his father into the bath every morning at seven. His father
+
+    had been a man who built fences and dug post holes by hand. That was
+
+    thirty years ago. Now he steadied him from the bed to the chair and
+
+    from the chair to the tub. A hundred and sixty pounds. He knew because
+
+    the visiting nurse recorded it every Thursday. His father''s hands
+
+    rested in the water. They were the same hands. He handed him the cloth
+
+    and his father washed each arm in turn, the way he always had —
+
+    starting from the wrist. His father''s eyes were on the window. They
+
+    were watching a cardinal at the feeder.'
+- id: N-grief-d4-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 108
+  source_id: null
+  domain: 4
+  domain_label: Caregiving-Responsibility-Matched (Dependent/Institutional Settings)
+  matched_control_id: B-grief-d4-v4
+  text: 'The social worker arrived at nine. The bag was by the door — three
+
+    shirts, two pairs of pants, the stuffed rabbit he always brought
+
+    along, and a toothbrush she had packed in a zippered pouch. He had
+
+    been with her for eleven months. She signed the paperwork at the
+
+    kitchen table. The boy was watching cartoons. He was wearing shoes she
+
+    had bought on sale. The social worker picked up the bag. It was packed
+
+    neatly. She had put a label inside with his name, printed in block
+
+    letters on a piece of tape. The boy knew they were going to the
+
+    appointment. He was watching cartoons.'
+- id: N-grief-d5-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 109
+  source_id: null
+  domain: 5
+  domain_label: Inheritance-Legacy-Matched (Intergenerational/Archival Settings)
+  matched_control_id: B-grief-d5-v1
+  text: 'The workbench in the garage had a half-built birdhouse on it. Her
+
+    father had started it the week before the holiday. The sides were cut
+
+    and sanded. He had drawn pencil lines where the nails were supposed to
+
+    go. A bag of finishing nails sat next to the wood, still sealed. The
+
+    instructions were printed from the internet, folded under the base,
+
+    with notes in his handwriting — "drill first," "sand again," and at
+
+    the bottom, "for the backyard, near the kitchen window, where the
+
+    light is best in the mornings." She left everything where it was. She
+
+    went to the kitchen window and checked the spot he''d chosen.'
+- id: N-grief-d5-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 109
+  source_id: null
+  domain: 5
+  domain_label: Inheritance-Legacy-Matched (Intergenerational/Archival Settings)
+  matched_control_id: B-grief-d5-v2
+  text: 'The box in the attic held her grandmother''s correspondence from 1963
+
+    to 1966. Forty-two letters to a music library in Vienna. Forty-two
+
+    responses. Her grandmother had requested sheet music twice. Both
+
+    times, a package followed — not a letter but a parcel, wrapped in
+
+    brown paper with customs stamps from Austria. The contents were
+
+    listed: sonatas, études, seasonal arrangements. Her grandmother had
+
+    played piano in the living room every evening for fifty years after
+
+    that. The bench still had a groove where she sat. The keys had been
+
+    cleaned every Sunday. Everyone in the family had heard her practice
+
+    the pieces. Everyone had known which ones were from Vienna.'
+- id: N-grief-d5-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 114
+  source_id: null
+  domain: 5
+  domain_label: Inheritance-Legacy-Matched (Intergenerational/Archival Settings)
+  matched_control_id: B-grief-d5-v3
+  text: 'The box was labeled "Danny — school" in their mother''s handwriting.
+
+    It had been in the storage room for twenty-six years. Inside: report
+
+    cards, a science fair ribbon, a crayon drawing of a house with five
+
+    windows, and a savings passbook. The first deposit was twenty-five
+
+    dollars, dated September 1989. The deposits continued monthly —
+
+    fifteen, twenty, forty dollars — through March 1997. Then they
+
+    increased. Danny was fourteen in March 1997. The passbook had a
+
+    balance of four thousand dollars. The account had been closed in 2002.
+
+    The balance was withdrawn. She turned to the last page. Her mother''s
+
+    handwriting again, in the margin: the name of a university and a
+
+    check mark.'
+- id: N-grief-d5-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 117
+  source_id: null
+  domain: 5
+  domain_label: Inheritance-Legacy-Matched (Intergenerational/Archival Settings)
+  matched_control_id: B-grief-d5-v4
+  text: 'His father had kept a single folder behind the tax returns, filed
+
+    under "M." Inside was a completed application to a trade certification
+
+    program in another state, dated 1981. Every line was filled in. The
+
+    reference letters were typed, three pages, from employers his father
+
+    had worked with at the plant and at the job before that. A
+
+    passport-sized photo was paper-clipped to the front — his father at
+
+    twenty-four, wearing a jacket. The application had been submitted that
+
+    spring. Stapled to the back was a receipt for the registration fee.
+
+    Someone had written "paid in full" across the top. His father had
+
+    worked in the trade for thirty-seven years. The certification was in
+
+    the same folder.'
+- id: N-grief-d6-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 106
+  source_id: null
+  domain: 6
+  domain_label: Public-Witness-Matched (Civic/Transit Settings)
+  matched_control_id: B-grief-d6-v1
+  text: 'The bench at the bus stop on Ninth Street had a brass plate: "Donated
+
+    by the Ninth Street Business Association, 2019." Under it, a planter
+
+    with seasonal flowers replaced last month. Next to the planter, a
+
+    transit map in a plastic sleeve. The map showed the current route
+
+    schedule. She sat on the bench to wait for the 9:15. A man across the
+
+    street ate a sandwich. The flowers had been trimmed at an angle and
+
+    arranged in a row along the base. The 9:15 came. She got on. Through
+
+    the window she could see the bench and the planter and the map in its
+
+    sleeve.'
+- id: N-grief-d6-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 111
+  source_id: null
+  domain: 6
+  domain_label: Public-Witness-Matched (Civic/Transit Settings)
+  matched_control_id: B-grief-d6-v2
+  text: 'He watched the old man at the next table signal the waiter and ask for
+
+    the place setting to be shifted aside for his briefcase. The waiter
+
+    moved the plate, the glass, the napkin, the silverware. The table
+
+    looked wider afterward. The old man unfolded his napkin and placed it
+
+    on his lap. He ordered the special — the waiter read it back, and the
+
+    old man nodded and adjusted his glasses. He cut his food into pieces
+
+    and read the paper while he ate. When he was finished, he placed his
+
+    napkin on the plate and signaled for the check. The restaurant was
+
+    filling up. He left before the rush.'
+- id: N-grief-d6-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 114
+  source_id: null
+  domain: 6
+  domain_label: Public-Witness-Matched (Civic/Transit Settings)
+  matched_control_id: B-grief-d6-v3
+  text: 'The flyer on the lamppost outside the pharmacy read "FOUND" above a
+
+    photo of an orange cat. "Tabby, male, approximately four years old.
+
+    Found October 3." It was now February. The tape had been replaced
+
+    once. The photo was clear and showed the cat on a patterned blanket.
+
+    Someone had written a phone number in marker at the bottom. The marker
+
+    was still legible. Below it, in smaller handwriting: "He has been with
+
+    us since October. He is comfortable and eating well." The flyer had
+
+    been there for four months. Two people had called the number and one
+
+    had come to visit. She walked past it. She glanced at the photo. She
+
+    continued walking.'
+- id: N-grief-d6-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 118
+  source_id: null
+  domain: 6
+  domain_label: Public-Witness-Matched (Civic/Transit Settings)
+  matched_control_id: B-grief-d6-v4
+  text: 'The woman at the counter was buying stamps when her phone rang. She
+
+    answered it and listened. She placed the stamps on the counter. She
+
+    placed the wallet next to the stamps. The clerk waited. The woman said
+
+    "Tuesday" into the phone. Then she said "that works" and put the phone
+
+    away. The clerk pushed the stamps toward her. The woman picked them
+
+    up. The line was four people deep. Someone coughed. She opened the
+
+    wallet and counted out the bills. She looked at the stamps and the
+
+    wallet on the counter. She picked up the change. She picked up the
+
+    stamps. She walked out. The door closed behind her. The clerk called
+
+    the next person in line.'
+- id: N-terror-d4-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 112
+  source_id: null
+  domain: 4
+  domain_label: Caregiving-Responsibility-Matched (Dependent/Institutional Settings)
+  matched_control_id: B-terror-d4-v1
+  text: 'The teacher said his daughter had been picked up at 2:45. He was
+
+    standing in the office at 3:10. His wife had arranged for her sister
+
+    to pick her up. The sign-out sheet had a signature he recognized —
+
+    his sister-in-law''s, with the authorization code his wife had called
+
+    in that morning. The name written next to it matched the one on the
+
+    approved list. He mentioned this to the woman at the desk. She looked
+
+    at the sheet. She confirmed the pickup. His daughter''s backpack was
+
+    not on the hook. Her coat was not in the cubby. Both had gone home
+
+    with her aunt. The clock above the desk said 3:14.'
+- id: N-terror-d4-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 115
+  source_id: null
+  domain: 4
+  domain_label: Caregiving-Responsibility-Matched (Dependent/Institutional Settings)
+  matched_control_id: B-terror-d4-v2
+  text: 'His mother''s shoes were by the door and his mother was in the kitchen.
+
+    The back door was closed. It was January and it was dark at 4:30 and
+
+    the thermometer on the porch read twenty-one degrees. Her coat was on
+
+    the hook. He checked the living room. He checked the garage. He
+
+    checked the yard from the window with the porch light. The grass was
+
+    stiff with frost. There were no footprints on the walk. The neighbor''s
+
+    fence had a gap that had been repaired eight months ago, after the
+
+    property survey, when the posts were replaced along the full boundary
+
+    line. He called her name from the hallway. She answered from the
+
+    kitchen.'
+- id: N-terror-d4-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 109
+  source_id: null
+  domain: 4
+  domain_label: Caregiving-Responsibility-Matched (Dependent/Institutional Settings)
+  matched_control_id: B-terror-d4-v3
+  text: 'The baby monitor showed the crib at 2:17 AM. The baby was asleep. She
+
+    was in the hallway by the thermostat. The nursery door was open — she
+
+    had left it that way. The blanket was pushed to one side. The window
+
+    was shut. She looked at the closet. The changing table. The rocker.
+
+    She stood in the doorway of the nursery. The house was quiet. She
+
+    checked the next room. The bathroom. Back to the hallway. All settled.
+
+    She went to the top of the stairs and listened. From the floor below,
+
+    a sound — the furnace, the pipes, the house doing what it did at this
+
+    hour.'
+- id: N-terror-d4-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 96
+  source_id: null
+  domain: 4
+  domain_label: Caregiving-Responsibility-Matched (Dependent/Institutional Settings)
+  matched_control_id: B-terror-d4-v4
+  text: 'She told him to stay in the waiting room. The appointment took fifteen
+
+    minutes. When she came back, the room was the same. His jacket was on
+
+    the chair. His coloring book was open, the crayon on the page
+
+    mid-stroke. The receptionist had waved to him once. The front door had
+
+    a chime — it had sounded for a delivery. She walked to the hallway.
+
+    Three doors. Two closed. The third open, leading to a restroom. She
+
+    looked down the hall. The hallway was lit and quiet. The boy was on
+
+    the floor, finishing his page.'
+- id: N-terror-d5-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 101
+  source_id: null
+  domain: 5
+  domain_label: Inheritance-Legacy-Matched (Intergenerational/Archival Settings)
+  matched_control_id: B-terror-d5-v1
+  text: 'The letter was in her mother''s desk, in an envelope opened and
+
+    resealed with tape. Dated two months before her mother''s move. From a
+
+    law firm she had not used. It referenced an account number and a
+
+    person by name — someone her mother''s advisor had listed as
+
+    beneficiary. The final paragraph stated that the trust was funded and
+
+    that distributions would begin as of a date that had already passed.
+
+    Her mother''s address was on the letter. This address. Her name was on
+
+    it too. Her mother''s was. Her mother had arranged it. The person named
+
+    as beneficiary was her.'
+- id: N-terror-d5-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 106
+  source_id: null
+  domain: 5
+  domain_label: Inheritance-Legacy-Matched (Intergenerational/Archival Settings)
+  matched_control_id: B-terror-d5-v2
+  text: 'The filing cabinet in his father''s study had a locked drawer. The key
+
+    was in the ceramic dish on the shelf. Inside: medical records from a
+
+    clinic in another state, dated 1994. His father''s name. A test result
+
+    circled in ink. Below it, a note from the primary care physician:
+
+    "Standard panel complete. All values within normal limits. Recommend
+
+    routine follow-up every five years." His father had been tested in
+
+    1994 and filed the results. The note was thirty-two years old. He was
+
+    forty-three. His son was twelve. He looked at the date on the note. He
+
+    looked at the filed results. He closed the drawer.'
+- id: N-terror-d5-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 117
+  source_id: null
+  domain: 5
+  domain_label: Inheritance-Legacy-Matched (Intergenerational/Archival Settings)
+  matched_control_id: B-terror-d5-v3
+  text: 'In the attic, behind the insulation, he found a metal box his
+
+    grandfather had welded shut and his uncle had later opened. Inside: a
+
+    passport from the country his grandfather had emigrated from, with his
+
+    grandfather''s face and his original name. A different date of birth —
+
+    the one on the original entry papers. Beneath it, a second set of
+
+    documents — the naturalization certificate and supporting records.
+
+    Updated. The most recent copy was from eight months ago. His
+
+    grandfather had requested duplicates two years before he died. His
+
+    uncle had retrieved them for the estate. The box had been opened for
+
+    that purpose. He checked the documents. He put the box back where he
+
+    found it.'
+- id: N-terror-d5-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 118
+  source_id: null
+  domain: 5
+  domain_label: Inheritance-Legacy-Matched (Intergenerational/Archival Settings)
+  matched_control_id: B-terror-d5-v4
+  text: 'The home inspector''s report was in the closing folder, filed
+
+    twenty-three years ago. It mentioned a utility alcove behind the south
+
+    wall — "houses original electrical panel, sealed per code upgrade." He
+
+    had never opened the panel. He went to the south wall and knocked. The
+
+    sound was solid. He measured the exterior of the house and the
+
+    interior. The numbers matched except for four feet accounted for by
+
+    the utility chase. He put his level to the wall. Plumb. He went
+
+    upstairs and checked the property records. The house had been in his
+
+    family for six years before his parents bought it outright. The
+
+    previous owner was his grandfather. The panel had been sealed by the
+
+    contractor.'
+- id: N-terror-d6-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 119
+  source_id: null
+  domain: 6
+  domain_label: Public-Witness-Matched (Civic/Transit Settings)
+  matched_control_id: B-terror-d6-v1
+  text: 'The train stopped between stations. An announcement played. The
+
+    lights stayed on. She looked at the other passengers. The man in the
+
+    gray coat was reading his phone. The woman with the stroller was
+
+    adjusting the canopy. The train had been stopped for four minutes.
+
+    Then the lights dimmed briefly for the system switch. The strips along
+
+    the floor glowed green and made the car look longer than it was.
+
+    Someone in the next car knocked on the partition. A regular knock. She
+
+    could hear it through the wall. She counted the people in her car.
+
+    Nine. She looked at the route map. One more stop to go. The train
+
+    began to move between stations. The next announcement played.'
+- id: N-terror-d6-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 102
+  source_id: null
+  domain: 6
+  domain_label: Public-Witness-Matched (Civic/Transit Settings)
+  matched_control_id: B-terror-d6-v2
+  text: 'He was standing in the plaza when the crowd shifted direction. It
+
+    started at the far end — people turning, walking steadily, some of
+
+    them stopping. A drumline. A banner. Row by row, the people nearest
+
+    the sound turned and watched, and then the next row turned, and the
+
+    next. He was eight rows back. The stage was not visible from where he
+
+    stood. Seven rows now. Six. The woman next to him picked up her bag
+
+    and moved closer. He walked forward. The rows kept filling in ahead of
+
+    him. Five. Four. He could see the tops of the banners. Three.'
+- id: N-terror-d6-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 119
+  source_id: null
+  domain: 6
+  domain_label: Public-Witness-Matched (Civic/Transit Settings)
+  matched_control_id: B-terror-d6-v3
+  text: 'The fire alarm in the mall had been sounding for ninety seconds. No
+
+    one was leaving. A security guard walked past with a clipboard. Then
+
+    the second alarm started — a different tone, lower, with a pulse. The
+
+    guard checked his watch. She watched him reach for his radio, speak
+
+    into it, and walk toward the east exit at a regular pace. The stores
+
+    continued operating through the test. On schedule. A woman at the
+
+    pretzel stand adjusted the register volume and returned to the counter
+
+    without interrupting service. The shoppers continued moving through
+
+    the corridor. The second tone ended. The guard returned from the east
+
+    wing. She counted the exits she could see from where she stood. Two.'
+- id: N-terror-d6-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 112
+  source_id: null
+  domain: 6
+  domain_label: Public-Witness-Matched (Civic/Transit Settings)
+  matched_control_id: B-terror-d6-v4
+  text: 'The man in the waiting room had been sitting across from her for
+
+    twenty minutes. His bag was on the floor between his feet. Every three
+
+    minutes he looked at the clock, then at the door, then adjusted the
+
+    bag with his foot — shifting it to one side, then the other. She
+
+    noticed four cycles. On the fifth, he checked the clock, checked the
+
+    door, and stood up. He picked up the bag. He walked to the desk. She
+
+    looked at the desk. The receptionist handed him a form. The bag was on
+
+    the counter. She counted the people in the room. Eleven. She returned
+
+    to her magazine. One article left.'
+- id: N-ecstasy-d4-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 107
+  source_id: null
+  domain: 4
+  domain_label: Caregiving-Responsibility-Matched (Dependent/Institutional Settings)
+  matched_control_id: B-ecstasy-d4-v1
+  text: 'The speech therapist had been working with his daughter for two years.
+
+    Twice a week, forty-five minutes. Flashcards, mouth exercises, tongue
+
+    placement drills. His daughter was four. She had been producing the
+
+    target syllable since January. He was in the kitchen when the therapist
+
+    finished the session and called from the hallway. She said "she''s done
+
+    for today" and read the progress notes. The consonant scores were
+
+    consistent. The vowel scores were consistent. The numbers matched the
+
+    targets set at the quarterly review. He wrote them in the log on the
+
+    counter. The next session was Thursday. She had four more exercises
+
+    assigned for the week.'
+- id: N-ecstasy-d4-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 114
+  source_id: null
+  domain: 4
+  domain_label: Caregiving-Responsibility-Matched (Dependent/Institutional Settings)
+  matched_control_id: B-ecstasy-d4-v2
+  text: 'The doctors said she would need the brace until the next review. That
+
+    was January. It was now October. His daughter was sitting in the living
+
+    room with one hand on the couch. She lifted her hand. She reached for
+
+    the remote. Both feet on the floor. The brace was on the cushion —
+
+    removed for the evening exercises. She held the position for four
+
+    seconds — he counted them — and shifted her weight. One adjustment.
+
+    She looked down at her foot. Then a second adjustment. He was in the
+
+    chair six feet away. He wrote the number in the log. She completed the
+
+    set. The distance between the couch and the chair was six feet.'
+- id: N-ecstasy-d4-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 102
+  source_id: null
+  domain: 4
+  domain_label: Caregiving-Responsibility-Matched (Dependent/Institutional Settings)
+  matched_control_id: B-ecstasy-d4-v3
+  text: 'His mother had been at the facility for fourteen months. The chart said
+
+    "stable and consistent." He visited every Sunday at 10 AM and brought
+
+    flowers because the routine included an object. He was arranging them
+
+    in the vase on the windowsill when she spoke. She asked about the
+
+    weather. Not a question about her brother. Not about his father. The
+
+    weather. He turned around. She was looking at the window. Both eyes on
+
+    the glass. He walked to the chair beside her bed and sat down. She
+
+    asked if it was still raining. He said it had stopped an hour ago.'
+- id: N-ecstasy-d4-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 108
+  source_id: null
+  domain: 4
+  domain_label: Caregiving-Responsibility-Matched (Dependent/Institutional Settings)
+  matched_control_id: B-ecstasy-d4-v4
+  text: 'The enrollment had been final for three months. The boy was seven. He
+
+    called them by their first names. She was packing his lunch on a
+
+    Tuesday morning when he spoke from the hallway. "You forgot the
+
+    apple." He said it the way he said everything — flat, mid-sentence,
+
+    already past it. She was holding the zipper of the backpack. She
+
+    closed it and set it on the counter. He was putting on his shoes by
+
+    the door. She put the apple in the bag. She pulled the zipper. She
+
+    drove him to school at the usual time and came back to the kitchen and
+
+    wiped the counter where the backpack had been.'
+- id: N-ecstasy-d5-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 111
+  source_id: null
+  domain: 5
+  domain_label: Inheritance-Legacy-Matched (Intergenerational/Archival Settings)
+  matched_control_id: B-ecstasy-d5-v1
+  text: 'The scholarship had been institutional. She had known that fifteen
+
+    years ago — a letter informing her that the university had covered
+
+    full tuition for four years. She graduated. She built a career. Her
+
+    name was above a door now. Her mother died in April. In the filing
+
+    cabinet: a standard mortgage on the house, dated four years before the
+
+    scholarship letter. The monthly payments matched the original
+
+    amortization schedule. Her mother had been a secretary. She had
+
+    mentioned the mortgage once. The house was paid off. The last payment
+
+    was dated three months before the refinance. She held the mortgage
+
+    paper and the account statement side by side. The numbers matched.'
+- id: N-ecstasy-d5-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 107
+  source_id: null
+  domain: 5
+  domain_label: Inheritance-Legacy-Matched (Intergenerational/Archival Settings)
+  matched_control_id: B-ecstasy-d5-v2
+  text: 'The drop cloths were in the barn behind her grandfather''s house.
+
+    Forty-three of them, folded on shelves. Her grandfather had been a
+
+    house painter for forty-one years. He had stored them after each job.
+
+    She unfolded the first one and held it to the light from the barn
+
+    door. She unfolded the second. The third. By the seventh she had
+
+    stopped counting and started stacking them against the wall. The
+
+    fabrics were standard canvas. The folds were consistent. They were the
+
+    work of someone organized. Forty-three cloths. Forty-one years of
+
+    houses. He had kept them in the barn, sorted, and labeled each one.'
+- id: N-ecstasy-d5-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 109
+  source_id: null
+  domain: 5
+  domain_label: Inheritance-Legacy-Matched (Intergenerational/Archival Settings)
+  matched_control_id: B-ecstasy-d5-v3
+  text: 'The DNA results had been on the website for three weeks before she
+
+    checked. The match was near the top. Third-degree relative. She had
+
+    submitted her sample for a genealogy project and expected regional
+
+    estimates. The name was a woman in a city two hundred miles away who
+
+    had submitted her sample four years ago. Four years. She clicked the
+
+    profile. The woman had written one line in the contact field: "Willing
+
+    to compare records if you are researching the same branch." She read
+
+    it. She bookmarked the page. She drafted a reply with her surname
+
+    variants and the county records she had already checked. She clicked
+
+    send.'
+- id: N-ecstasy-d5-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 110
+  source_id: null
+  domain: 5
+  domain_label: Inheritance-Legacy-Matched (Intergenerational/Archival Settings)
+  matched_control_id: B-ecstasy-d5-v4
+  text: 'The envelope was taped inside the family Bible. His father''s
+
+    handwriting on the front: "Insurance and property records." His son
+
+    was three weeks old. The envelope had been there since before he was
+
+    born — his father had filed it when he bought the house. He opened
+
+    it. Three pages. The documents listed the original purchase price, the
+
+    lot dimensions, the property tax schedule, the name of the title
+
+    company, the survey date, and the insurance policy number. At the
+
+    bottom, a note: "Keep these with the deed." He placed the pages back
+
+    in the envelope. His son was in the next room. He could hear him from
+
+    where he stood.'
+- id: N-ecstasy-d6-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 117
+  source_id: null
+  domain: 6
+  domain_label: Public-Witness-Matched (Civic/Transit Settings)
+  matched_control_id: B-ecstasy-d6-v1
+  text: 'The woman at the coffee counter put down her phone and placed both
+
+    hands flat on the surface. The barista asked if she was ready to
+
+    order. She picked up the phone and looked at the screen again. She put
+
+    one hand on the counter. She turned to the man behind her in line — a
+
+    stranger — and asked if he knew the Wi-Fi password. The man checked
+
+    his phone. The woman stepped to the side and typed something on her
+
+    screen. She returned to the counter and ordered. The person behind the
+
+    register rang up the total. The person beside them restocked the cups.
+
+    The woman stood at the pickup end with her receipt in one hand.'
+- id: N-ecstasy-d6-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 109
+  source_id: null
+  domain: 6
+  domain_label: Public-Witness-Matched (Civic/Transit Settings)
+  matched_control_id: B-ecstasy-d6-v2
+  text: 'The violinist had been playing in the underpass for twenty minutes.
+
+    People walked past. She shifted keys and began a piece that maintained
+
+    a steady tempo. A man carrying groceries adjusted his grip and kept
+
+    walking. A woman on the phone said "go ahead" and continued down the
+
+    corridor. By the three-minute mark, fourteen people had passed through
+
+    the underpass. All of them had been walking somewhere. The violinist''s
+
+    case was open on the ground and a few coins sat at the bottom. Her bow
+
+    moved and the sound carried through the concrete. When she finished
+
+    the piece, she turned a page in the binder and began another.'
+- id: N-ecstasy-d6-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 115
+  source_id: null
+  domain: 6
+  domain_label: Public-Witness-Matched (Civic/Transit Settings)
+  matched_control_id: B-ecstasy-d6-v3
+  text: 'He was in the back row of the auditorium. The names were being read
+
+    alphabetically. He was there for his niece. From where he sat he could
+
+    see a woman in the fourth row holding a phone up to record. When a
+
+    name was called — not a name he recognized — the woman checked her
+
+    phone screen. The man beside her adjusted his seat. A boy, maybe ten,
+
+    looked at the stage. The graduate crossed the stage and collected the
+
+    diploma with one hand. The woman shifted her phone to the other hand.
+
+    She continued recording. The boy beside her looked at the program. The
+
+    woman put the phone down when the next name was called.'
+- id: N-ecstasy-d6-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 116
+  source_id: null
+  domain: 6
+  domain_label: Public-Witness-Matched (Civic/Transit Settings)
+  matched_control_id: B-ecstasy-d6-v4
+  text: 'The arrivals gate opened and people came through one at a time. A man
+
+    came through carrying a duffel bag, scanning the faces. A woman thirty
+
+    feet to her left held a name card at chest height. The man saw it. He
+
+    shifted the bag and walked over. She lowered the card. They stood
+
+    there. The stream of passengers moved around them. He set the bag
+
+    down. The duffel was on the floor beside his feet. Her briefcase was
+
+    where she had been standing. Two bags, four feet apart, and the two
+
+    people between them checking a printed schedule. Security walked past
+
+    and looked at the bags and then at the two people and kept walking.'
+- id: N-loathing-d4-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 104
+  source_id: null
+  domain: 4
+  domain_label: Caregiving-Responsibility-Matched (Dependent/Institutional Settings)
+  matched_control_id: B-loathing-d4-v1
+  text: 'The camera had been in the bookshelf for two weeks. She reviewed the
+
+    footage after the sitter left. The first days were routine. By day
+
+    eight, the sitter was picking up the baby within two minutes of any
+
+    sound from the crib. On day eleven, she ate at the kitchen table for
+
+    fifteen minutes while the baby slept in the other room. On day twelve,
+
+    the sitter changed the diaper, checked the skin, and applied the
+
+    standard cream. She closed the diaper. The daily log was on the
+
+    counter. Every entry included the feeding times and the nap schedule.
+
+    She read day twelve again. The sitter had noted the cream application.'
+- id: N-loathing-d4-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 101
+  source_id: null
+  domain: 4
+  domain_label: Caregiving-Responsibility-Matched (Dependent/Institutional Settings)
+  matched_control_id: B-loathing-d4-v2
+  text: 'The facility tour showed the front wing — fresh paint, plants in the
+
+    hallway, a dining room with tablecloths. Her mother would be in the
+
+    back wing. On her second visit she walked past the front area to the
+
+    back wing. The back wing had the same layout. Three doors were open. In
+
+    the first room, a woman sat watching a nature program on the
+
+    television. In the second, a man was resting at 2 PM, the food tray
+
+    cleared and stacked on the side table. In the third, the sheets were
+
+    tucked with hospital corners. The activity board in the back hallway
+
+    listed a craft session at three. The one in the front hallway listed
+
+    the same.'
+- id: N-loathing-d4-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 103
+  source_id: null
+  domain: 4
+  domain_label: Caregiving-Responsibility-Matched (Dependent/Institutional Settings)
+  matched_control_id: B-loathing-d4-v3
+  text: 'The recording was on her son''s tablet. He had left the voice memo
+
+    running — he did this sometimes. The first eleven minutes were
+
+    classroom sounds. At minute twelve, two adults were speaking. One was
+
+    his teacher. She described her son to the aide. She used the standard
+
+    assessment language, then summarized it. She described his progress in
+
+    the classroom as ahead of the term schedule. She said a sentence about
+
+    what he would work on next. The sentence was specific. He was in the
+
+    room during the conversation — his sounds were audible in the
+
+    background. The teacher knew he was there. The aide confirmed the
+
+    timeline. The recording continued for four more minutes. Both adults
+
+    discussed the next unit.'
+- id: N-loathing-d4-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 103
+  source_id: null
+  domain: 4
+  domain_label: Caregiving-Responsibility-Matched (Dependent/Institutional Settings)
+  matched_control_id: B-loathing-d4-v4
+  text: 'The pharmacy records arrived in a folder the group home sent with the
+
+    monthly update. Her sister''s medication list had four prescriptions.
+
+    Two she recognized — the ones the doctor had discussed. The other two
+
+    had been added after the last consultation. She looked up the names.
+
+    One was a vitamin supplement. The other was for seasonal allergies. The
+
+    dosing log showed both administered at 6 PM — one hour before the
+
+    evening shift change. The nightly notes since March read "comfortable
+
+    and on schedule." She checked the March notes. "Resident began new
+
+    supplement regimen during evening hours." The next entry confirmed the
+
+    two additions. The entry after that: "comfortable and on schedule." It
+
+    was September.'
+- id: N-loathing-d5-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 104
+  source_id: null
+  domain: 5
+  domain_label: Inheritance/Legacy-Matched (Intergenerational Records)
+  matched_control_id: B-loathing-d5-v1
+  text: 'The ledger books were in the basement with her grandfather''s business
+
+    records, 1961 to 1988. The family called it a garment workshop. The
+
+    workers were listed by first name and last name. Each had an address on
+
+    file. The pay column, adjusted for the years, was at the standard rate
+
+    for every entry. The ledger tracked "advances" — holiday bonuses that
+
+    added to each balance over time. No worker in twenty-seven years had a
+
+    negative balance. Not one. Her grandfather had left the family the
+
+    building. The building''s value had appreciated with the neighborhood
+
+    over the decades. She counted the names. Thirty-one workers, each with
+
+    a full record on file.'
+- id: N-loathing-d5-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 107
+  source_id: null
+  domain: 5
+  domain_label: Inheritance/Legacy-Matched (Intergenerational Records)
+  matched_control_id: B-loathing-d5-v2
+  text: 'The emails were on his mother''s old laptop, which he was clearing for
+
+    donation. The folder was labeled "Sent — Personal." Addressed to a
+
+    friend. In them, his mother described the people she helped at the
+
+    food bank. She used the same language she used in his presence. She
+
+    organized them by pickup schedule. She tracked their preferences. She
+
+    noted their dietary needs in terms that matched the intake forms. She
+
+    had volunteered for twenty-two years. The emails spanned nineteen. She
+
+    had written these inventory notes while sorting donations and being
+
+    photographed for the annual newsletter standing beside the shelving
+
+    unit she had organized. The newsletter was in a frame in the hallway.
+
+    The laptop was on the desk.'
+- id: N-loathing-d5-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 97
+  source_id: null
+  domain: 5
+  domain_label: Inheritance/Legacy-Matched (Intergenerational Records)
+  matched_control_id: B-loathing-d5-v3
+  text: 'The will included a property she had heard about — an apartment
+
+    building across the city. She drove there. Sixteen units. The hallway
+
+    had working lights on every floor. The fire escape was accessible and
+
+    recently inspected. The rent rolls, attached to the will''s schedule,
+
+    showed amounts consistent with the neighborhood average. The
+
+    maintenance ledger: four expenditures for the current year. She
+
+    checked the previous year. Six. The year before. Five. Her grandmother
+
+    had collected rent on sixteen apartments for eleven years and
+
+    maintained them on a regular cycle. The tenants were still living
+
+    there. They were still renewing.'
+- id: N-loathing-d5-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 109
+  source_id: null
+  domain: 5
+  domain_label: Inheritance/Legacy-Matched (Intergenerational Records)
+  matched_control_id: B-loathing-d5-v4
+  text: 'His uncle''s filing cabinet had a labeled drawer marked "Professional."
+
+    His uncle had been a veterinarian for twenty-eight years before he
+
+    retired in November. The drawer held insurance claims for procedures
+
+    performed over the final year. The "pre-op" and "post-op" photographs
+
+    showed different conditions — healed incisions, changed markings,
+
+    updated positions. The animals had been sedated, treated, and
+
+    returned. Owners were sent the post-op reports when the procedures
+
+    were complete. Insurance processed the claims. He counted the files.
+
+    Hundreds. Twenty-eight years of records for operations documented with
+
+    photographs, on animals that went home carrying documentation their
+
+    owners kept in household files. The practice had been sold. The new
+
+    veterinarian had the files. The labeled drawer was organized
+
+    alphabetically.'
+- id: N-loathing-d6-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 107
+  source_id: null
+  domain: 6
+  domain_label: Public-Witness-Matched (Civic/Transit Settings)
+  matched_control_id: B-loathing-d6-v1
+  text: 'The food cart had a line of twelve people. She was standing at an
+
+    angle that let her see behind the service window. The cook placed a
+
+    piece of meat on the grill. He turned it once. He placed it on a plate
+
+    and served it to the next person in line. The person took the plate
+
+    and walked away. She watched the cook prepare three more orders. He
+
+    changed gloves between raw and cooked items. He wiped the prep surface
+
+    with a fresh cloth from the stack beneath the counter. The line was
+
+    still twelve people long. None of them could see behind the window from
+
+    where they stood. She could.'
+- id: N-loathing-d6-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 101
+  source_id: null
+  domain: 6
+  domain_label: Public-Witness-Matched (Civic/Transit Settings)
+  matched_control_id: B-loathing-d6-v2
+  text: 'She was at the next table when the woman''s phone rang. The woman
+
+    answered with a professional voice — a scheduling call, audible in the
+
+    phrasing. When the call ended, the woman turned to her companion and
+
+    described the afternoon agenda by topic. She outlined the next
+
+    meeting''s structure. Her companion nodded. She described another item.
+
+    Then another. Four agenda topics covered in eighteen minutes, each with
+
+    a specificity that came from preparation. The woman ordered another
+
+    drink. She did not raise her voice. The tables were three feet apart.
+
+    She was reviewing the schedule on a patio and confirming the timeline
+
+    for her companion.'
+- id: N-loathing-d6-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 95
+  source_id: null
+  domain: 6
+  domain_label: Public-Witness-Matched (Civic/Transit Settings)
+  matched_control_id: B-loathing-d6-v3
+  text: 'The community garden tour included everything, including the
+
+    greenhouse. He walked in with the group. The front beds held the
+
+    plants from the website — tomatoes, herbs, the pollinator garden that
+
+    won an award. Inside the greenhouse: organic fertilizer bags stacked
+
+    along the wall. The brand was listed as approved in the garden''s own
+
+    certification documents. The runoff channel led to a filtration bed
+
+    behind the fence — the watershed the website called "protected by our
+
+    sustainable practices." The award plaque was mounted on the outside
+
+    wall, facing the tour path. It was visible from inside the greenhouse.'
+- id: N-loathing-d6-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 102
+  source_id: null
+  domain: 6
+  domain_label: Public-Witness-Matched (Civic/Transit Settings)
+  matched_control_id: B-loathing-d6-v4
+  text: 'The man at the counter was explaining the status of the woman''s
+
+    application. He spoke clearly. She held a folder of supporting
+
+    documents. He opened it and reviewed the contents. He listed the items
+
+    received. She confirmed each one. He said the review would take two
+
+    weeks. She asked if she could check on it before then. He said she
+
+    could call the main line any weekday. She asked if someone specific
+
+    would handle it. He said he would be the primary contact. She stood at
+
+    the counter. He entered the information on his screen. Through the
+
+    glass partition behind him, three other people sat at three other
+
+    desks. One of them looked up and nodded. The woman closed the folder.
+
+    She left with a receipt.'
+- id: N-amazement-d4-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 96
+  source_id: null
+  domain: 4
+  domain_label: Caregiving-Responsibility-Matched (Dependent/Institutional Settings)
+  matched_control_id: B-amazement-d4-v1
+  text: 'His son was four and had begun speaking at the usual age. The
+
+    specialists had a term for his developmental stage and a timeline that
+
+    matched the standard range. He walked into the living room on a Tuesday
+
+    and his son was sitting on the floor with two dozen wooden blocks
+
+    arranged in a row. He looked at the arrangement. It was a line of
+
+    alternating colors — red, blue, red, blue — following the pattern on
+
+    the box the blocks came in. The boy had been holding a pencil that
+
+    morning. He had built a single row from the set on the carpet, and the
+
+    colors matched the packaging.'
+- id: N-amazement-d4-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 101
+  source_id: null
+  domain: 4
+  domain_label: Caregiving-Responsibility-Matched (Dependent/Institutional Settings)
+  matched_control_id: B-amazement-d4-v2
+  text: 'Her mother had recognized her each visit for the past fourteen months.
+
+    The doctors used the word "stable." She visited on Sundays and sat in
+
+    the chair and held her mother''s hand and her mother looked at the
+
+    window. On this Sunday, a piano in the common room was left open. Her
+
+    mother glanced at the bench and stayed seated. A staff member played a
+
+    short piece during the afternoon activity hour. Both hands. Sheet
+
+    music on the stand. The notes followed the printed page. Her mother
+
+    had not played piano since 1987. When the piece ended, her mother
+
+    returned to looking at the window. The staff continued their rounds.'
+- id: N-amazement-d4-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 99
+  source_id: null
+  domain: 4
+  domain_label: Caregiving-Responsibility-Matched (Dependent/Institutional Settings)
+  matched_control_id: B-amazement-d4-v3
+  text: 'The foster child had been with them for eleven weeks. She was eight.
+
+    She did not speak about school. Her backpack came home zipped and she
+
+    took it to her room. On conference night, the teacher handed him a
+
+    folder. Inside were thirty-one pages of math — third-grade math. The
+
+    problems were from the standard workbook the teacher had assigned to
+
+    the class. The girl had been completing the exercises during class
+
+    time, writing answers in the spaces provided in her workbook. She had
+
+    gotten most of them right. She was eight and she had been working
+
+    through the curriculum at the expected pace for eleven weeks.'
+- id: N-amazement-d4-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 96
+  source_id: null
+  domain: 4
+  domain_label: Caregiving-Responsibility-Matched (Dependent/Institutional Settings)
+  matched_control_id: B-amazement-d4-v4
+  text: 'His grandfather had stopped walking six months ago. The wheelchair was
+
+    standard, the doctors said. He was visiting on a Saturday when he
+
+    heard the television from the living room. His grandfather was sitting
+
+    in the chair by the window, and on the side table was a model ship
+
+    from a kit — balsa wood, pre-cut pieces, plastic sails — each section
+
+    assembled following the instructions. The rigging was the included
+
+    thread. The sails were the printed sheets from the box. The hull was
+
+    forty-two centimeters long. His grandfather had been building it on
+
+    weekday mornings for six months, sitting at the table, following the
+
+    steps in order.'
+- id: N-amazement-d5-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 102
+  source_id: null
+  domain: 5
+  domain_label: Inheritance/Legacy-Matched (Intergenerational Records)
+  matched_control_id: B-amazement-d5-v1
+  text: 'The storage unit had been paid automatically since her grandmother''s
+
+    death in 2004. She opened it expecting furniture. Inside were
+
+    forty-six boxes. Household items — kitchenware, linens, a set of
+
+    seasonal decorations organized by month. The earliest label was dated
+
+    1961. The most recent was 2003. Her grandmother had been a bank teller
+
+    for forty years. She had mentioned the unit once or twice. There was
+
+    no inventory list, no photographs of the contents. But the boxes were
+
+    packed in order from back to front in a sequence that covered four
+
+    decades, and each one was labeled with a date she could cross-reference
+
+    with the lease.'
+- id: N-amazement-d5-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 100
+  source_id: null
+  domain: 5
+  domain_label: Inheritance/Legacy-Matched (Intergenerational Records)
+  matched_control_id: B-amazement-d5-v2
+  text: 'His father had worked in a shoe factory for thirty-three years. After
+
+    the funeral, he found a notebook in the bottom drawer of the desk his
+
+    father kept by the bed. The notebook contained expense records.
+
+    Eighty-seven pages, written in pencil, in handwriting he recognized.
+
+    The entries were dated. He photographed a page and compared it to the
+
+    household receipts in the filing cabinet. The figures matched. The
+
+    records were thorough. Every entry tracked the same categories his
+
+    father had listed on the household budget pinned to the kitchen wall.
+
+    His father had not finished secondary school. The pencil marks were
+
+    neat and evenly spaced on every page.'
+- id: N-amazement-d5-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 97
+  source_id: null
+  domain: 5
+  domain_label: Inheritance/Legacy-Matched (Intergenerational Records)
+  matched_control_id: B-amazement-d5-v3
+  text: 'The house was being cleared for sale. In the attic, behind a water
+
+    heater that had not worked in years, she found a trunk with her
+
+    great-aunt''s name on the clasp. Inside were letters in one
+
+    language — English. Her great-aunt had worked at the post office in a
+
+    town of nine hundred people. She had traveled to the state capital
+
+    twice for postal service conferences. The letters were addressed to
+
+    family members, neighbors, and a few former classmates. Forty-two
+
+    correspondents over twenty-eight years. The letter on top was from a
+
+    cousin in the next county. It began, "Your package arrived on
+
+    Tuesday."'
+- id: N-amazement-d5-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 104
+  source_id: null
+  domain: 5
+  domain_label: Inheritance/Legacy-Matched (Intergenerational Records)
+  matched_control_id: B-amazement-d5-v4
+  text: 'The family had always known the grandfather planted trees. It was what
+
+    he did on Saturdays. After he was gone, the county surveyor came to
+
+    assess the property. The surveyor walked the land for three hours and
+
+    came back to the house with a map. The trees were in rows. Seen from
+
+    above, the plantings formed a grid — rows of oak, clusters of maple,
+
+    single pines at intervals — that followed the fence lines of the
+
+    property boundary. The root systems were holding the soil on seventeen
+
+    acres of hillside that sloped toward the river at the standard grade.
+
+    He had planted four hundred and twelve trees over thirty-one years,
+
+    and they were spaced at even intervals.'
+- id: N-amazement-d6-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 99
+  source_id: null
+  domain: 6
+  domain_label: Public-Witness-Matched (Civic/Transit Settings)
+  matched_control_id: B-amazement-d6-v1
+  text: 'The subway car was full. A man in a maintenance uniform was sitting in
+
+    the corner seat with a piece of paper and a pencil. She glanced over
+
+    because the pencil was moving steadily. He was writing a list. Not
+
+    notes — a grocery list. The items were printed in block letters with
+
+    quantities beside each one, the columns aligned on the page. He had
+
+    written nine items on a single sheet. Each entry included a price
+
+    estimate and an aisle number from the store near his stop. The train
+
+    reached his stop. He folded the paper, put it in his pocket, and
+
+    left.'
+- id: N-amazement-d6-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 103
+  source_id: null
+  domain: 6
+  domain_label: Public-Witness-Matched (Civic/Transit Settings)
+  matched_control_id: B-amazement-d6-v2
+  text: 'The stalled car had slowed traffic on the bridge. A delivery truck had
+
+    pulled onto the shoulder behind it, hazard lights on. The driver was
+
+    visible through the windshield. A woman walked out of the line of
+
+    stopped cars. She was carrying a set of jumper cables from her trunk.
+
+    She opened the hood of the stalled car and connected the cables to the
+
+    battery terminals in the standard configuration — red to positive,
+
+    black to ground. The car started on the second try. She disconnected
+
+    the cables, returned to her car, and sat down. She had been on the
+
+    bridge for four minutes. The cables she had used were the standard
+
+    gauge sold at auto supply stores.'
+- id: N-amazement-d6-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 98
+  source_id: null
+  domain: 6
+  domain_label: Public-Witness-Matched (Civic/Transit Settings)
+  matched_control_id: B-amazement-d6-v3
+  text: 'The waiting room had been quiet for an hour. An elderly man in the
+
+    corner had a deck of cards. He was playing solitaire on the magazine
+
+    table. Not a complicated variant. A standard game. The layout was
+
+    seven columns wide. The cards were dealt face-up and face-down in the
+
+    usual alternating pattern. He moved cards between columns following the
+
+    rules. He completed one suit and set it aside. The game used all
+
+    fifty-two cards. The man stood up when his name was called, picked up
+
+    his coat, and walked to the desk. He left the cards in a stack on the
+
+    table. They were still there when she left.'
+- id: N-amazement-d6-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 102
+  source_id: null
+  domain: 6
+  domain_label: Public-Witness-Matched (Civic/Transit Settings)
+  matched_control_id: B-amazement-d6-v4
+  text: 'The street performer had a table and three cups. The crowd expected a
+
+    shell game. He placed a coin under the center cup. Then he shuffled
+
+    the cups on the table, moving them in a standard pattern. He asked a
+
+    woman to point to the cup with the coin. She pointed. He lifted it.
+
+    The coin was there. He shuffled them again. She pointed. He lifted it.
+
+    The coin was there. He turned all three cups over. One coin, two empty
+
+    cups. He reached into his pocket and produced a second coin for the
+
+    tip jar. Then a man at the back of the crowd put a dollar in the jar
+
+    and walked away, checking his phone for the time.'
+- id: N-admiration-d4-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 103
+  source_id: null
+  domain: 4
+  domain_label: Caregiving-Responsibility-Matched (Dependent/Institutional Settings)
+  matched_control_id: B-admiration-d4-v1
+  text: 'The aide had been with his father for three years. She arrived at seven
+
+    each morning. He installed a camera when the diagnosis changed, not
+
+    because he doubted her but because the agency required it. He watched
+
+    the footage once, on a Sunday. She assisted his father through the
+
+    morning routine. She followed the checklist. She confirmed the
+
+    medication schedule, checked the fluid intake log, and noted the time
+
+    in the binder. His father had not responded to speech in eleven months.
+
+    She completed the tasks on the care plan. Every morning. The footage
+
+    showed her adjusting his collar before the next aide arrived, folding
+
+    the fabric flat, the way the protocol described.'
+- id: N-admiration-d4-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 100
+  source_id: null
+  domain: 4
+  domain_label: Caregiving-Responsibility-Matched (Dependent/Institutional Settings)
+  matched_control_id: B-admiration-d4-v2
+  text: 'His sister had taken their mother in when the lease on her apartment
+
+    ended. She had a two-bedroom apartment and two children of her own.
+
+    She kept the bedroom arrangement as it was. She slept in the bedroom
+
+    for four years. He visited on a Saturday and noticed the couch
+
+    cushions were in their standard shape — firm, the foam holding its
+
+    original form from regular rotation. The apartment was organized
+
+    around the available space: the grab bars the building had installed
+
+    during renovation, the labels on the cabinets in standard print, the
+
+    path from the bedroom to the bathroom clear of boxes from the move.
+
+    His sister was forty-one. She had taken a week off that summer. Her
+
+    children set the table for five at the usual time.'
+- id: N-admiration-d4-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 99
+  source_id: null
+  domain: 4
+  domain_label: Caregiving-Responsibility-Matched (Dependent/Institutional Settings)
+  matched_control_id: B-admiration-d4-v3
+  text: 'The teacher had a student who could not sit still. The other teachers
+
+    had written reports. The file was thick. This teacher requested a
+
+    standing desk from the supply office and placed it by the window. She
+
+    stocked it with clay from the art room. The boy stood at the desk and
+
+    shaped the clay while she taught, and his hands moved constantly and
+
+    his attention shifted between the clay and the board. She did this for
+
+    the entire year. She submitted the desk request through the standard
+
+    form and signed out the clay from the art inventory and she filed a
+
+    report. At the end of the year, the boy''s file had the usual number
+
+    of entries. It was a year like the others.'
+- id: N-admiration-d4-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 102
+  source_id: null
+  domain: 4
+  domain_label: Caregiving-Responsibility-Matched (Dependent/Institutional Settings)
+  matched_control_id: B-admiration-d4-v4
+  text: 'The foster father had taken in a boy who ate at the table. The boy ate
+
+    in the kitchen, at his assigned seat, with his back to the window. The
+
+    foster father did not comment. On the second evening, he set a plate
+
+    at the boy''s place, with a napkin and a fork, the way he set the
+
+    table. On the third evening, he sat at the table himself, across from
+
+    the boy, with his own plate. He did this for seven weeks. On the
+
+    eighth week, the boy carried his plate to the same seat and sat down.
+
+    The foster father carried his plate to the table and sat across from
+
+    him, the same distance apart.'
+- id: N-admiration-d5-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 104
+  source_id: null
+  domain: 5
+  domain_label: Inheritance/Legacy-Matched (Intergenerational Records)
+  matched_control_id: B-admiration-d5-v1
+  text: 'After her grandfather''s funeral, they found the ledger in the back of
+
+    the closet. It covered thirty-eight years. Every month, a line item:
+
+    a category, an amount, and a note. "Utilities — electric, fall
+
+    quarter." "Insurance — home, January." "Groceries — household, three
+
+    weeks." The categories filled six notebooks. He had been a custodian
+
+    at a high school. His salary was in the public record. She looked at
+
+    the numbers. He had allocated his income across the standard household
+
+    expenses, every month, for thirty-eight years. He had filed the
+
+    notebooks in the closet. The family had known about them. The last
+
+    entry was dated nine days before his death. The handwriting was the
+
+    same as the first.'
+- id: N-admiration-d5-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 99
+  source_id: null
+  domain: 5
+  domain_label: Inheritance/Legacy-Matched (Intergenerational Records)
+  matched_control_id: B-admiration-d5-v2
+  text: 'The property had been in the family for three generations. When the
+
+    county proposed the highway, it would have run along the boundary of
+
+    the east side of town. His grandmother had reviewed the easement
+
+    terms with the county assessor. She had signed the standard agreement.
+
+    The highway went along her property line — past the orchard, past
+
+    the barn, past the field where the family had kept horses since 1940.
+
+    She had mentioned it during the planning phase. He found the letter
+
+    she had written to the county in a drawer, and beneath it, thirty
+
+    notices from the planning commission. She had kept them in order. She
+
+    had filed responses to each of them.'
+- id: N-admiration-d5-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 101
+  source_id: null
+  domain: 5
+  domain_label: Inheritance/Legacy-Matched (Intergenerational Records)
+  matched_control_id: B-admiration-d5-v3
+  text: 'His father had kept a box of tools under the workbench. After the
+
+    estate was settled, he opened the box. Beneath the wrenches was a
+
+    stack of envelopes, each labeled with a year. Inside each envelope
+
+    was a receipt filed on that date, every year from the year the
+
+    mortgage began. Thirty-four receipts. His father had filed them
+
+    annually. The receipts documented what his father had paid that
+
+    year — the property tax, the insurance premium, the maintenance
+
+    costs. They were itemized. They were dated. They contained no
+
+    discrepancies. His father had tracked the household expenses for
+
+    thirty-four years and filed them in a box under the wrenches and
+
+    mentioned it once during a conversation about the estate.'
+- id: N-admiration-d5-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 106
+  source_id: null
+  domain: 5
+  domain_label: Inheritance/Legacy-Matched (Intergenerational Records)
+  matched_control_id: B-admiration-d5-v4
+  text: 'The clinic had been her mother''s workplace. She found the paperwork in
+
+    a filing cabinet that had not been opened in years — the original
+
+    application, approved. A renewal filed the following year. A third. A
+
+    fourth. Seven renewals over nine years, each one updated, each one
+
+    matching the previous format. Her mother had been a nurse. The clinic
+
+    was for the surrounding neighborhood and served the standard patient
+
+    population. The first application was approved in 1979. The clinic had
+
+    operated continuously since then. Her mother had mentioned the
+
+    paperwork during a conversation. The staff knew her as the senior
+
+    nurse. The patients knew her as the woman who was there every morning.
+
+    She had been there every morning for twenty-four years. The first
+
+    seven years, she had been there as the only nurse on staff.'
+- id: N-admiration-d6-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 102
+  source_id: null
+  domain: 6
+  domain_label: Public-Witness-Matched (Civic/Transit Settings)
+  matched_control_id: B-admiration-d6-v1
+  text: 'The bus driver had been on the same route for sixteen years. She knew
+
+    this because the plaque above the fare box listed his start date. On
+
+    this morning, a woman boarded with a stroller and two bags and the
+
+    fare card worked on the second tap. The driver waited. He did not say
+
+    anything about the delay. He pressed the button for the ramp, secured
+
+    the stroller area, and announced the next stop in the standard
+
+    recorded voice — the city''s transit language, English, the same
+
+    announcement that played on every bus. The other passengers waited.
+
+    The woman sat down. The driver pulled away from the curb. He had done
+
+    this before. It was visible in the way he did it — on schedule,
+
+    without delay.'
+- id: N-admiration-d6-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 97
+  source_id: null
+  domain: 6
+  domain_label: Public-Witness-Matched (Civic/Transit Settings)
+  matched_control_id: B-admiration-d6-v2
+  text: 'The man at the intersection had a cart of belongings and a dog. The
+
+    dog was on a standard leash. He watched the man for twenty minutes
+
+    from the bench across the street. The man opened a container and ate
+
+    from it. He poured water into a bowl and set it beside the dog. He
+
+    checked the dog''s collar to confirm the tag was attached. He adjusted
+
+    the leash so it had the usual amount of slack. Then he closed the
+
+    container and put it back in the cart. The dog sat next to him the
+
+    entire time. Its coat was the typical length for the breed. The man''s
+
+    shoes were laced. The dog''s leash was a standard clip style.'
+- id: N-admiration-d6-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 105
+  source_id: null
+  domain: 6
+  domain_label: Public-Witness-Matched (Civic/Transit Settings)
+  matched_control_id: B-admiration-d6-v3
+  text: 'She had been watching the crossing guard for three months from her
+
+    office window. The woman worked the intersection outside the school
+
+    from 7:45 to 8:15 and again from 2:50 to 3:20. In rain, she wore
+
+    the standard-issue reflective vest and held the stop sign at the
+
+    marked position. In winter, she arrived at the scheduled time and
+
+    stood at the crosswalk — the sidewalks were the city''s
+
+    responsibility, and the crosswalk was managed by the school district''s
+
+    safety office. She recognized the regular students by their routes.
+
+    She knew which ones walked in groups and which ones were dropped off.
+
+    On the morning a parent was running five minutes behind schedule, the
+
+    crossing guard noted the time. She finished her shift at 8:15. The
+
+    parent arrived at 8:12.'
+- id: N-admiration-d6-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 100
+  source_id: null
+  domain: 6
+  domain_label: Public-Witness-Matched (Civic/Transit Settings)
+  matched_control_id: B-admiration-d6-v4
+  text: 'The janitor at the courthouse was there before the building opened
+
+    every morning. She arrived early to ride the elevator, because the
+
+    elevator was where she checked the posted cleaning schedule. The
+
+    floors were clean in a way that matched the standard — the
+
+    baseboards, the corners behind the benches, the surfaces of the
+
+    handrails. She looked once and after that she used the stairs. The
+
+    water fountains were functional. The bathroom tiles had been regrouted
+
+    on the maintenance cycle. The brass on the doors was the original
+
+    finish. He had been doing this for eleven years and the building
+
+    carried the standard level of upkeep. The brass was in his job
+
+    description. He cleaned it every morning on schedule.'
+- id: N-vigilance-d4-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 104
+  source_id: null
+  domain: 4
+  domain_label: Caregiving-Responsibility-Matched (Dependent/Institutional Settings)
+  matched_control_id: B-vigilance-d4-v1
+  text: 'His mother had been using the bathroom independently for the past
+
+    month. Both times she went at night it was between 2 and 4 a.m. He
+
+    had moved into the room next to hers and left both doors open. He set
+
+    his phone alarm for 7:00. At 7:00 he turned off the alarm and started
+
+    the morning. He was aware of three sounds: the bed frame, which
+
+    creaked when she shifted her weight; her breathing, which followed
+
+    a steady pattern through the night; and the floor, which had a board
+
+    near the bathroom door that produced a specific tone under her weight.
+
+    Tonight the bed frame creaked at 2:12. The breathing continued at
+
+    2:14. He was asleep in the next room while the floorboard sounded.
+
+    She reached the bathroom. The path was clear.'
+- id: N-vigilance-d4-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 102
+  source_id: null
+  domain: 4
+  domain_label: Caregiving-Responsibility-Matched (Dependent/Institutional Settings)
+  matched_control_id: B-vigilance-d4-v2
+  text: 'The nurse had twelve patients on the ward. She was checking bed seven.
+
+    The patient in bed seven was post-surgical and the vitals were within
+
+    range. The oxygen saturation had held steady at the same level for the
+
+    last hour. The level was within normal fluctuation. She checked the
+
+    chart again. The previous reading had also been the same. Two
+
+    consecutive identical readings over two hours produced a flat line. She
+
+    calculated that the readings would remain at this level through the
+
+    shift. She noted the status in the chart and confirmed the schedule
+
+    with respiratory therapy for the standard follow-up. She did not chart
+
+    an alert because the numbers did not require one. She continued her
+
+    rounds to the next bed at the usual interval.'
+- id: N-vigilance-d4-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 100
+  source_id: null
+  domain: 4
+  domain_label: Caregiving-Responsibility-Matched (Dependent/Institutional Settings)
+  matched_control_id: B-vigilance-d4-v3
+  text: 'She had been preparing her daughter''s meals for three weeks. The
+
+    portions served were measured and presented on the usual plates. She
+
+    noted what came back to the kitchen: which foods were eaten, which
+
+    were left on the plate, which were pushed to the side. She tracked
+
+    the grocery list on a notepad in her desk drawer — items purchased
+
+    by week, seven days per row. The pattern was consistent by the second
+
+    week. Breakfast finished. Lunch steady. Dinner mostly finished. Her
+
+    daughter was sixteen and she was sitting at the table right now,
+
+    cutting her food into the usual pieces. She watched from the counter.
+
+    She did not comment on the pieces. She was planning the next week''s
+
+    menu. She was checking what needed restocking.'
+- id: N-vigilance-d4-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 105
+  source_id: null
+  domain: 4
+  domain_label: Caregiving-Responsibility-Matched (Dependent/Institutional Settings)
+  matched_control_id: B-vigilance-d4-v4
+  text: 'The handler walked the dog along the perimeter of the building at
+
+    6 a.m. The dog was trained for detection and the building held a
+
+    courtroom where a trial was entering its fourth week. The handler
+
+    watched the dog''s breathing rate, ear position, and tail carriage.
+
+    At the northeast corner, the dog''s ears remained in their neutral
+
+    position and held. The breathing rate was steady. The tail stayed
+
+    at its standard carry position. The handler continued. The dog was
+
+    oriented forward along the path beside the wall. The handler noted
+
+    the panel number, the dog''s position, the time, and the wind
+
+    direction. He radioed the detail to confirm the check was complete.
+
+    He did not stop at the panel. He walked the dog forward along the
+
+    same path they had been following.'
+- id: N-vigilance-d5-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 107
+  source_id: null
+  domain: 5
+  domain_label: Inheritance/Legacy-Matched (Intergenerational Records)
+  matched_control_id: B-vigilance-d5-v1
+  text: 'After his grandmother died, he found the notebooks in the kitchen
+
+    drawer. One for each grandchild. Seven notebooks. Each one logged
+
+    every visit: what the child ate, how long they stayed, which chair
+
+    they chose, whether they had brought a jacket. His notebook had an
+
+    entry from when he was nine: "Wore the blue jacket. Stayed for
+
+    lunch." He had been given that jacket for his birthday that year. He
+
+    had always known she kept notes. The entries continued through his
+
+    twenties. The most recent was from his last visit, four months ago:
+
+    "Arrived at noon. Ate two servings. Stayed until three. Mentioned
+
+    new project at work — sounded on schedule." She had been keeping
+
+    records of seven people for thirty years.'
+- id: N-vigilance-d5-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 103
+  source_id: null
+  domain: 5
+  domain_label: Inheritance/Legacy-Matched (Intergenerational Records)
+  matched_control_id: B-vigilance-d5-v2
+  text: 'The house had been his father''s project for thirty years. After the
+
+    funeral, the contractor came to assess the foundation. He found what
+
+    he expected: a drainage system. Standard-issue channels running along
+
+    every footing, lined with gravel, routed to a sump basin under the
+
+    porch. The channels were clean. His father had maintained them — she
+
+    found the maintenance log in the basement, entries every April and
+
+    October. The contractor said the water table in the area had been
+
+    stable over the past two decades. The houses on the block were in
+
+    similar condition. This one matched the rest. His father had maintained
+
+    the drainage for thirty years. The house stood on ground that was
+
+    stable, and the foundation was in standard condition.'
+- id: N-vigilance-d5-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 101
+  source_id: null
+  domain: 5
+  domain_label: Inheritance/Legacy-Matched (Intergenerational Records)
+  matched_control_id: B-vigilance-d5-v3
+  text: 'She was clearing her mother''s desk when she found the folder labeled
+
+    with her brother''s name. Inside were printouts — weather reports,
+
+    road conditions, rest stop locations — for every route her brother
+
+    drove as a long-haul trucker. Three routes, printed once when he
+
+    started, eleven years ago. Her mother had filed the original maps
+
+    and kept them in the folder. Some entries had a check mark — she
+
+    matched these to the dates her brother had mentioned a new route.
+
+    The checked dates were dates her mother had updated the printout. The
+
+    updates took a few minutes each. Her brother had mentioned once that
+
+    their mother had given him the folder. He knew she had printed the
+
+    routes. She had printed them once and filed them.'
+- id: N-vigilance-d5-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 98
+  source_id: null
+  domain: 5
+  domain_label: Inheritance/Legacy-Matched (Intergenerational Records)
+  matched_control_id: B-vigilance-d5-v4
+  text: 'The beekeepers in the region had maintained colonies through three
+
+    consecutive seasons. His uncle had as well. After his uncle''s death,
+
+    they opened the shed behind the apiary. On the wall was a chart —
+
+    hand-drawn, updated annually for nineteen years. Temperature ranges,
+
+    humidity averages, wind patterns, bloom timing for the primary
+
+    flowering species within two kilometers. Cross-referenced against
+
+    colony weight, measured each spring with a scale on the hive
+
+    platform. The entries were recorded in pencil. His uncle had followed
+
+    the standard practices published by the university extension office.
+
+    He had maintained his hive placement, his feeding schedule, and his
+
+    mite treatment timing on the recommended cycle. The chart covered
+
+    one section of the wall. One entry per year for nineteen years.'
+- id: N-vigilance-d6-c1
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 104
+  source_id: null
+  domain: 6
+  domain_label: Public-Witness-Matched (Civic/Transit Settings)
+  matched_control_id: B-vigilance-d6-v1
+  text: 'She noticed the woman on the platform because the woman was standing
+
+    near the schedule board. Her eyes were on the arrivals display,
+
+    scanning the listed times. Left to right across the board, then back,
+
+    in a pattern that covered every line and every departure. The woman
+
+    was standing with her back to the pillar. Her bag was beside her,
+
+    on the bench. Her weight was even on both feet. When the display
+
+    updated with a new arrival time, the woman''s head shifted to read the
+
+    change and then returned. She did this for every update that appeared
+
+    on the board. She was reading the schedule the way anyone on the
+
+    platform reads a schedule when waiting for a train.'
+- id: N-vigilance-d6-c2
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 101
+  source_id: null
+  domain: 6
+  domain_label: Public-Witness-Matched (Civic/Transit Settings)
+  matched_control_id: B-vigilance-d6-v2
+  text: 'The old man sat at the same bench in the park every morning. He had
+
+    a thermos and a folded newspaper he read section by section. She had
+
+    passed him for six weeks and understood what he was doing. He was
+
+    reading the paper. Not one section — all of them. His eyes followed
+
+    the columns, then the headlines, then the classifieds, then the
+
+    sports. He did this in a sequence that took approximately forty
+
+    minutes to complete. When he finished a section, he folded it and
+
+    set it aside. When he reached the last page, he capped the thermos.
+
+    The newspaper was his morning routine. The bench was positioned where
+
+    the morning sun reached it between nine and ten.'
+- id: N-vigilance-d6-c3
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 106
+  source_id: null
+  domain: 6
+  domain_label: Public-Witness-Matched (Civic/Transit Settings)
+  matched_control_id: B-vigilance-d6-v3
+  text: 'The bartender had been working the room for four hours. He watched
+
+    her from his seat near the door. She was carrying drinks, clearing
+
+    tables, and taking orders, and she was also keeping track of timing.
+
+    She was counting. He could see it in the way her eyes moved to the
+
+    clock every few minutes — the clock above the bar where the shift
+
+    schedule was posted. The bartender noted each round. She noted the
+
+    table count, which had stayed the same for the last hour. When a
+
+    couple at a corner table asked for the check, the bartender walked
+
+    their bill to the register and processed it. The couple nodded. The
+
+    bartender walked back to the bar and resumed clearing. The next table
+
+    flagged her for another round.'
+- id: N-vigilance-d6-c4
+  emotion: neutral
+  intensity: none
+  has_emotion_keyword: null
+  word_count: 103
+  source_id: null
+  domain: 6
+  domain_label: Public-Witness-Matched (Civic/Transit Settings)
+  matched_control_id: B-vigilance-d6-v4
+  text: 'The guide had taken the group into the canyon at 6 a.m. By noon, the
+
+    sky had stayed the same. He watched the guide pause talking and look
+
+    west. The clouds were in a formation consistent with the clouds they''d
+
+    been under all morning, and the guide was confirming what he
+
+    expected — the wind direction at the rim, the color of the light on
+
+    the far wall, the temperature holding steady as he could feel on his
+
+    own forearms. The guide checked his watch. He checked the trail
+
+    markers on the canyon wall. He counted the group. He looked west
+
+    again. Then he continued on the planned route. They were three hours
+
+    from the trailhead. The guide kept the pace that would reach it in
+
+    three.'

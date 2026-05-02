@@ -1,0 +1,29 @@
+# Replication artifacts (results JSON, sentinels, logs are produced by runs)
+activations/
+results/
+logs/
+.hf_cache/
+
+# Secrets
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.uv/
+*.egg-info/
+build/
+dist/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# uv lockfile is intentionally committed (deterministic env)
+# uv.lock
